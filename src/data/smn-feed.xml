@@ -5,46 +5,46 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:50:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:31:22 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” de 40 a 50 km/h con rachas de 60 a 80 km/h: Tamaulipas y Veracruz.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 40 a 50 km/h con rachas de 60 a 80 km/h: Tamaulipas, Veracruz, Oaxaca y Chiapas (istmo y golfo de Tehuantepec).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h: Coahuila y Nuevo León.]]></description>
-      <pubDate>Sun, 29 Nov 2026 15:50:15 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-11-29-f978</guid>
+      <description><![CDATA[Evento de “Norte” de 40 a 50 km/h con rachas de 60 a 80 km/h: Tamaulipas, Veracruz, Oaxaca y Chiapas (istmo y golfo de Tehuantepec).]]></description>
+      <pubDate>Sun, 29 Nov 2026 21:31:14 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-11-29-0ef8</guid>
       <category>Alerta</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 665 | 29 de Noviembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 666 | 29 de Noviembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS MUY FUERTES EN YUCATÁN Y QUINTANA ROO
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PREVEN LLUVIAS MUY FUERTES EN YUCATÁN Y QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 665
+No. Aviso: 666
 Ciudad de México a 29 de Noviembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-LLUVIAS MUY FUERTES EN YUCATÁN Y QUINTANA ROO
+EN LAS PRÓXIMAS HORAS SE PREVEN LLUVIAS MUY FUERTES EN YUCATÁN Y QUINTANA ROO
 
  
 
-Este día, la primera tormenta invernal se debilitará a una vaguada en niveles medios y altos de la atmósfera y se desplazará lentamente sobre el centro y oriente del país, además del golfo de México, ocasionando lluvias puntuales muy fuertes en Yucatán y Quintana Roo; lluvias fuertes en Guerrero, Oaxaca, Puebla, Tabasco y Campeche; chubascos en Veracruz y Chiapas, y lluvias aisladas en Hidalgo, Tlaxcala, Estado de México, Ciudad de México y Morelos. Asimismo, mantendrá el ambiente frío a muy frío durante la mañana en entidades de la Mesa del Norte, la Mesa Central y el oriente del territorio nacional, con probabilidad de caída de nieve o aguanieve en zonas por arriba de 2,800 msnm del Estado de México, Puebla y Veracruz. Por otra parte, un nuevo frente frío núm.…]]></description>
+Para esta noche y madrugada del lunes, la primera tormenta invernal ahora como una vaguada en niveles medios y altos de la atmósfera, se desplazará lentamente sobre el oriente del país y el golfo de México, ocasionando lluvias puntuales muy fuertes en Yucatán (norte y este) y Quintana Roo (norte); lluvias fuertes en Guerrero (centro y este), Oaxaca (oeste), Puebla (sur) y Campeche (norte y suroeste); chubascos en Veracruz, Tabasco y Chiapas, y lluvias aisladas en Hidalgo, Tlaxcala, Estado de México, Ciudad de México y Morelos. Asimismo, se mantendrá el ambiente frío a muy frío durante la mañana en entidades de la Mesa del Norte, la Mesa Central y el oriente de la República Mexicana, con probabilidad de caída de nieve o aguanieve en zonas por arriba de 2,800 msnm de Puebla y Veracruz. Por otra parte, el frente frío núm. 9 se desplazará sobre el noreste y oriente del territorio nacional.…]]></description>
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-11-29-665</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-11-29-666</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 29 de noviembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 29 de noviembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 29 de noviembre del 2026
-Emisión: 15:00
+Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 29 Nov 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-11-29-12</guid>
