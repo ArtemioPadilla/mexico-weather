@@ -5,52 +5,57 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:00:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 667 | 30 de Noviembre del 2026 | Emisión 06:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN VERACRUZ, OAXACA, CHIAPAS Y LA PENÍNSULA DE YUCATÁN
-
----
-Pronóstico Meteorológico General
-No. Aviso: 667
-Ciudad de México a 30 de Noviembre del 2026.
-Emisión: 06:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- 
-
-SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN VERACRUZ, OAXACA, CHIAPAS Y LA PENÍNSULA DE YUCATÁN
-
-Para hoy, el frente frío núm. 9 se desplazará sobre el golfo de México e interaccionará con una vaguada en niveles medios y altos de la atmósfera que se localizará sobre el oriente del país, generando lluvias puntuales fuertes en Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo, así como lluvias aisladas en Puebla y Guerrero. La masa de aire frío asociada al frente ocasionará evento de “Norte” con rachas de viento de 70 a 90 km/h en el istmo y golfo de Tehuantepec; de 60 a 80 km/h durante la mañana en Veracruz, y de 40 a 60 km/h en Tamaulipas y Tabasco; además de mantener el ambiente matutino frío a muy frío en la Mesa del Norte y la Mesa Central. Por su parte, el ingreso de humedad procedente del océano Pacífico ocasionara chubascos en Baja California. En el resto del país, predominará cielo despejado a parcialmente nublado y sin lluvia.
-
- 
-
-…]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-11-30-667</guid>
-      <category>Pronóstico General</category>
-    </item>
-    <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 30 de noviembre del 2026 | Emisión 09:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 01 de diciembre del 2026 | Emisión 00:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 30 de noviembre del 2026
-Emisión: 09:00
+Ciudad de México, 01 de diciembre del 2026
+Emisión: 00:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-11-30-12</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-01-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” 50 a 60 km/h con rachas de 70 a 90 km/h: istmo y golfo de Tehuantepec (Oax y Chis); de 40 a 50 km/h con rachas de 60 a 80 km/h, durante la mañana: Ver.</title>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas durante la madrugada del martes: zonas serranas de Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” 50 a 60 km/h con rachas de 70 a 90 km/h: istmo y golfo de Tehuantepec (Oax y Chis); de 40 a 50 km/h con rachas de 60 a 80 km/h, durante la mañana: Ver.]]></description>
-      <pubDate>Mon, 30 Nov 2026 09:42:42 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-11-30-4754</guid>
+      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas durante la madrugada del martes: zonas serranas de Chihuahua y Durango.]]></description>
+      <pubDate>Tue, 01 Dec 2026 01:00:22 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-01-ea88</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 30 NOV 2026: Se prevén lluvias muy fuertes en zonas de Chiapas y Tabasco</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_11_30.pdf</link>
+      <description><![CDATA[Se prevén lluvias muy fuertes en zonas de Chiapas y Tabasco — Reporte Vespertino del 30 NOV 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_11_30.pdf]]></description>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_11_30</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 668 | 30 de Noviembre del 2026 | Emisión 18:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y TABASCO • DE NOVIEMBRE FINALIZA LA TEMPORADA DE CICLONES TROPICALES
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 668
+Ciudad de México a 30 de Noviembre del 2026.
+Emisión: 18:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+
+EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y TABASCO
+
+ 
+
+Para esta noche y madrugada del martes, el frente frío núm. 9 se extiende sobre el golfo de México y el sureste del territorio nacional, interacciona con una vaguada en niveles medios y altos de la atmósfera sobre el oriente del país, generando lluvias puntuales muy fuertes en Chiapas (noroeste) y Tabasco (sur); lluvias fuertes en Oaxaca (este), Veracruz (sur), Campeche, Yucatán y Quintana Roo, y lluvias aisladas en Puebla y Guerrero. La masa de aire frío asociada al frente ocasionará evento de “Norte” con rachas de viento de 70 a 90 km/h en el istmo y golfo de Tehuantepec; de 50 a 70 km/h en Veracruz (sur), y de 30 a 50 km/h en Tabasco; además de mantener el ambiente matutino frío a muy frío en la Mesa del Norte y la Mesa Central. La entrada de humedad mantendrá lluvias aisladas en Baja California.…]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-11-30-668</guid>
+      <category>Pronóstico General</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 30 NOV 2026: Se pronostican lluvias fuertes en zonas de Veracruz, Oaxaca, Chiapas y la península de Yucatán</title>
@@ -82,14 +87,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican lluvias torrenciales en zonas de Jalisco, Colima y Michoacán por la primera tormenta invernal — Reporte Vespertino del 27 NOV 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_11_27.pdf]]></description>
       <pubDate>Fri, 27 Nov 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_11_27</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 27 NOV 2026: Debido a la primera tormenta invernal se prevén lluvias torrenciales y caída de nieve o aguanieve en zonas de Jalisco,...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_11_27.pdf</link>
-      <description><![CDATA[Debido a la primera tormenta invernal se prevén lluvias torrenciales y caída de nieve o aguanieve en zonas de Jalisco,... — Reporte Matutino del 27 NOV 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_11_27.pdf]]></description>
-      <pubDate>Fri, 27 Nov 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_11_27</guid>
       <category>Comunicado</category>
     </item>
   </channel>
