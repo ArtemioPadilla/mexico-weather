@@ -5,83 +5,87 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:39:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:13:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
-      <title>⚠️ Alerta SMN: Lluvias muy fuertes con puntuales intensas (75 a 150 mm): Baja California (norte y centro).</title>
+      <title>⚠️ Alerta SMN: Frente frío núm.10, vórtice de núcleo frío y corrientes en chorro polar y subtropical.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Probabilidad de caída de nieve o aguanieve: sierras de Baja California. Viento de 40 a 60 km/h con rachas de 70 a 90 km/h: golfo de California, Baja California y ...]]></description>
-      <pubDate>Tue, 01 Dec 2026 22:39:06 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-01-9e96</guid>
+      <description><![CDATA[Frente frío núm.10, vórtice de núcleo frío y corrientes en chorro polar y subtropical.]]></description>
+      <pubDate>Wed, 02 Dec 2026 23:12:57 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-02-cccb</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 02 DEC 2026: Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf</link>
+      <description><![CDATA[Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa — Reporte Vespertino del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf]]></description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_02</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 01 DEC 2026: Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf</link>
+      <description><![CDATA[Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California — Reporte Vespertino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf]]></description>
+      <pubDate>Wed, 02 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_01</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>📋 SMN Comunicado 02 DEC 2026: Se pronostican lluvias intensas en regiones de Sonora, Chihuahua y Sinaloa</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Reporte2026_12_2.pdf</link>
+      <description><![CDATA[Se pronostican lluvias intensas en regiones de Sonora, Chihuahua y Sinaloa — Comunicado del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Reporte2026_12_2.pdf]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-Reporte2026_12_2</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Comunicado 01 DEC 2026: En la Temporada de Lluvias y Ciclones 2026 se registraron 30 ciclones tropicales</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Comunicado164-26.pdf</link>
       <description><![CDATA[En la Temporada de Lluvias y Ciclones 2026 se registraron 30 ciclones tropicales — Comunicado del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Comunicado164-26.pdf]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-Comunicado164-26</guid>
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 670 | 01 de Diciembre del 2026 | Emisión 18:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 672 | 02 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[DURANTE ESTA NOCHE, SE PRONOSTICAN LLUVIAS INTENSAS, VIENTOS FUERTES Y CAÍDA DE NIEVE EN ZONAS DE BAJA CALIFORNIA
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS Y VIENTOS FUERTES EN REGIONES DE CHIHUAHUA, SONORA Y SINALOA, ADEMÁS DE POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN ZONAS DE BAJA CALIFORNIA, SONORA Y CHIHUAHUA
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 670
-Ciudad de México a 01 de Diciembre del 2026.
+No. Aviso: 672
+Ciudad de México a 02 de Diciembre del 2026.
 Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-DURANTE ESTA NOCHE, SE PRONOSTICAN LLUVIAS INTENSAS, VIENTOS FUERTES Y CAÍDA DE NIEVE EN ZONAS DE BAJA CALIFORNIA
+SE PRONOSTICAN LLUVIAS INTENSAS Y VIENTOS FUERTES EN REGIONES DE CHIHUAHUA, SONORA Y SINALOA, ADEMÁS DE POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN ZONAS DE BAJA CALIFORNIA, SONORA Y CHIHUAHUA 
 
- 
-
- 
-
-En el transcurso de esta noche y madrugada del miércoles, el frente frío núm. 10 se extenderá sobre el noroeste del país, asociado con un vórtice de núcleo frío, una vaguada en altura y con las corrientes en chorro polar y subtropical, generarán descenso de temperatura y rachas de viento de hasta 90 km/h en dicha región, con posibles tolvaneras en Sonora y Chihuahua, así como lluvias puntuales intensas en Baja California (norte y centro), muy fuertes en Sonora (noroeste y norte), fuertes en Baja California Sur (norte) e intervalos de chubascos en zonas de Chihuahua y Sinaloa,  además, se prevén condiciones para la caída de nieve o aguanieve en sierras de Baja California. Por su parte, el frente núm.…]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-01-670</guid>
+Se pronostica que, durante esta noche y madrugada del jueves, el frente frío núm. 10 se desplace sobre el norte de México, asociado con un vórtice de núcleo frío sobre el suroeste de Estados Unidos y con las corrientes en chorro polar y subtropical, manteniendo fuertes rachas de viento de hasta 90 km/h en Sonora, Chihuahua y Durango, así como lluvias puntuales intensas en Sonora (este, noreste y sur), Chihuahua (oeste y suroeste) y Sinaloa (norte), muy fuertes en Durango (noroeste), fuertes en Baja California (norte y centro), chubascos en Baja California Sur y lluvias aisladas en Coahuila. Asimismo, persistirán las condiciones para la caída de nieve o aguanieve en sierras de Baja California, Sonora y Chihuahua.…]]></description>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-02-672</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 01 de diciembre del 2026 | Emisión 21:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 02 de diciembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 01 de diciembre del 2026
+Ciudad de México, 02 de diciembre del 2026
 Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-01-12</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-02-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 01 DEC 2026: Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California</title>
+      <title>📋 SMN Reporte Matutino 01 DEC 2026: Se prevén para este martes lluvias intensas, caída de nieve, descenso de temperatura y vientos fuertes en Baja Califor...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_1_2026.pdf</link>
-      <description><![CDATA[Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California — Reporte Matutino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_1_2026.pdf]]></description>
-      <pubDate>Tue, 01 Dec 2026 07:00:00 -0600</pubDate>
+      <description><![CDATA[Se prevén para este martes lluvias intensas, caída de nieve, descenso de temperatura y vientos fuertes en Baja Califor... — Reporte Matutino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_1_2026.pdf]]></description>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_1_2026</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Vespertino 30 NOV 2026: Se prevén lluvias muy fuertes en zonas de Chiapas y Tabasco</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_11_30.pdf</link>
-      <description><![CDATA[Se prevén lluvias muy fuertes en zonas de Chiapas y Tabasco — Reporte Vespertino del 30 NOV 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_11_30.pdf]]></description>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_11_30</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 30 NOV 2026: Se pronostican lluvias fuertes en zonas de Veracruz, Oaxaca, Chiapas y la península de Yucatán</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_11_30.pdf</link>
-      <description><![CDATA[Se pronostican lluvias fuertes en zonas de Veracruz, Oaxaca, Chiapas y la península de Yucatán — Reporte Matutino del 30 NOV 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_11_30.pdf]]></description>
-      <pubDate>Mon, 30 Nov 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_11_30</guid>
       <category>Comunicado</category>
     </item>
   </channel>
