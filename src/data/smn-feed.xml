@@ -5,22 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:13:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:03:44 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
-    <item>
-      <title>⚠️ Alerta SMN: Frente frío núm.10, vórtice de núcleo frío y corrientes en chorro polar y subtropical.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Frente frío núm.10, vórtice de núcleo frío y corrientes en chorro polar y subtropical.]]></description>
-      <pubDate>Wed, 02 Dec 2026 23:12:57 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-02-cccb</guid>
-      <category>Alerta</category>
-    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 02 DEC 2026: Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf</link>
       <description><![CDATA[Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa — Reporte Vespertino del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf]]></description>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_02</guid>
       <category>Comunicado</category>
     </item>
@@ -28,7 +20,7 @@
       <title>📋 SMN Reporte Vespertino 01 DEC 2026: Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf</link>
       <description><![CDATA[Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California — Reporte Vespertino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf]]></description>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_01</guid>
       <category>Comunicado</category>
     </item>
@@ -36,7 +28,7 @@
       <title>📋 SMN Comunicado 02 DEC 2026: Se pronostican lluvias intensas en regiones de Sonora, Chihuahua y Sinaloa</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Reporte2026_12_2.pdf</link>
       <description><![CDATA[Se pronostican lluvias intensas en regiones de Sonora, Chihuahua y Sinaloa — Comunicado del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Reporte2026_12_2.pdf]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-Reporte2026_12_2</guid>
       <category>Comunicado</category>
     </item>
@@ -44,49 +36,57 @@
       <title>📋 SMN Comunicado 01 DEC 2026: En la Temporada de Lluvias y Ciclones 2026 se registraron 30 ciclones tropicales</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Comunicado164-26.pdf</link>
       <description><![CDATA[En la Temporada de Lluvias y Ciclones 2026 se registraron 30 ciclones tropicales — Comunicado del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/Comunicado164-26.pdf]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-Comunicado164-26</guid>
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 672 | 02 de Diciembre del 2026 | Emisión 18:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 04 de diciembre del 2026 | Emisión 00:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
+      <description><![CDATA[Aviso de Potencial de Tormentas
+Ciudad de México, 04 de diciembre del 2026
+Emisión: 00:00
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-04-12</guid>
+      <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 03 DEC 2026: Se pronostican condiciones estables y baja probabilidad de lluvia en gran parte del país</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_03.pdf</link>
+      <description><![CDATA[Se pronostican condiciones estables y baja probabilidad de lluvia en gran parte del país — Reporte Matutino del 03 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_03.pdf]]></description>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_03</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:03:33 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-04-e25a</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 674 | 03 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS Y VIENTOS FUERTES EN REGIONES DE CHIHUAHUA, SONORA Y SINALOA, ADEMÁS DE POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN ZONAS DE BAJA CALIFORNIA, SONORA Y CHIHUAHUA
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS, SE PRONOSTICA BAJA PROBABILIDAD DE LLUVIA EN GRAN PARTE DEL TERRITORIO NACIONAL
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 672
-Ciudad de México a 02 de Diciembre del 2026.
+No. Aviso: 674
+Ciudad de México a 03 de Diciembre del 2026.
 Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-SE PRONOSTICAN LLUVIAS INTENSAS Y VIENTOS FUERTES EN REGIONES DE CHIHUAHUA, SONORA Y SINALOA, ADEMÁS DE POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN ZONAS DE BAJA CALIFORNIA, SONORA Y CHIHUAHUA 
+EN LAS PRÓXIMAS HORAS, SE PRONOSTICA BAJA PROBABILIDAD DE LLUVIA EN GRAN PARTE DEL TERRITORIO NACIONAL
 
-Se pronostica que, durante esta noche y madrugada del jueves, el frente frío núm. 10 se desplace sobre el norte de México, asociado con un vórtice de núcleo frío sobre el suroeste de Estados Unidos y con las corrientes en chorro polar y subtropical, manteniendo fuertes rachas de viento de hasta 90 km/h en Sonora, Chihuahua y Durango, así como lluvias puntuales intensas en Sonora (este, noreste y sur), Chihuahua (oeste y suroeste) y Sinaloa (norte), muy fuertes en Durango (noroeste), fuertes en Baja California (norte y centro), chubascos en Baja California Sur y lluvias aisladas en Coahuila. Asimismo, persistirán las condiciones para la caída de nieve o aguanieve en sierras de Baja California, Sonora y Chihuahua.…]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-02-672</guid>
+Para esta noche y madrugada del viernes, el frente frío núm. 10 se extenderá sobre el norte y noreste de México, interaccionará con las corrientes en chorro polar y subtropical, propiciando rachas fuertes de viento, ambiente frío a muy frío, así como lluvias con intervalos de chubascos en Durango y Chihuahua, además de lluvias aisladas en Tamaulipas. A su vez, el ingreso de humedad del océano Pacífico, golfo de México y mar Caribe, ocasionará lluvias con intervalos de chubascos en Chiapas y Quintana Roo, y lluvias aisladas en Michoacán, Guerrero, Oaxaca, Veracruz, Tabasco, Campeche y Yucatán. Simultáneamente, un nuevo frente frío (núm.…]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-03-674</guid>
       <category>Pronóstico General</category>
-    </item>
-    <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 02 de diciembre del 2026 | Emisión 21:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
-      <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 02 de diciembre del 2026
-Emisión: 21:00
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-02-12</guid>
-      <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 01 DEC 2026: Se prevén para este martes lluvias intensas, caída de nieve, descenso de temperatura y vientos fuertes en Baja Califor...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_1_2026.pdf</link>
-      <description><![CDATA[Se prevén para este martes lluvias intensas, caída de nieve, descenso de temperatura y vientos fuertes en Baja Califor... — Reporte Matutino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_1_2026.pdf]]></description>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_1_2026</guid>
-      <category>Comunicado</category>
     </item>
   </channel>
 </rss>
