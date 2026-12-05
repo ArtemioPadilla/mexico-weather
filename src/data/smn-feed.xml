@@ -5,9 +5,25 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:36:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:28:33 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Chihuahua y Durango.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Chihuahua y Durango.]]></description>
+      <pubDate>Fri, 04 Dec 2026 22:28:21 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-04-bea3</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 04 DEC 2026: Para esta noche, se prevén lluvias fuertes en la Península de Yucatán</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf</link>
+      <description><![CDATA[Para esta noche, se prevén lluvias fuertes en la Península de Yucatán — Reporte Vespertino del 04 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf]]></description>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_04</guid>
+      <category>Comunicado</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 02 DEC 2026: Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf</link>
@@ -15,22 +31,6 @@
       <pubDate>Fri, 04 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_02</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Vespertino 01 DEC 2026: Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf</link>
-      <description><![CDATA[Para esta noche, se pronostican lluvias intensas, vientos fuertes y caída de nieve en regiones de Baja California — Reporte Vespertino del 01 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_01.pdf]]></description>
-      <pubDate>Fri, 04 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_01</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Rachas de viento de 40 a 60 km/h: zonas de Baja California.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Rachas de viento de 40 a 60 km/h: zonas de Baja California.]]></description>
-      <pubDate>Fri, 04 Dec 2026 16:36:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-04-fc88</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Comunicado 02 DEC 2026: Se pronostican lluvias intensas en regiones de Sonora, Chihuahua y Sinaloa</title>
@@ -41,32 +41,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 675 | 04 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 676 | 04 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN LA PENINSULA DE YUCATÁN, MANTENIENDOSE EL AMBIENTE FRÍO A MUY FRÍO DURANTE LA MAÑANA Y NOCHE SOBRE ESTADOS DE LA MESA DEL NORTE Y MESA CENTRAL
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN LA PENINSULA DE YUCATÁN
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 675
+No. Aviso: 676
 Ciudad de México a 04 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN LA PENINSULA DE YUCATÁN, MANTENIENDOSE EL AMBIENTE FRÍO A MUY FRÍO DURANTE LA MAÑANA Y NOCHE SOBRE ESTADOS DE LA MESA DEL NORTE Y MESA CENTRAL
+EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN LA PENINSULA DE YUCATÁN
 
-Para hoy, el frente núm. 10 con características de estacionario, se extenderá sobre el noreste del territorio nacional y ocasionará lluvias aisladas en Tamaulipas. A su vez, el frente frío núm. 11 se desplazará sobre el noroeste de México, se asociará con una circulación ciclónica en niveles medios y altos de la atmósfera y las corrientes en chorro polar y subtropical, originando rachas fuertes de viento e intervalos de chubascos en Baja California y Sonora y lluvias aisladas en Baja California Sur.…]]></description>
+Para esta noche y madrugada del sábado, el frente núm. 10 se extenderá con características de estacionario sobre el noreste mexicano y ocasionará lluvias aisladas en Tamaulipas. Por otra parte, el frente frío núm. 11 se desplazará sobre el noroeste del territorio nacional, se asociará con una circulación ciclónica en niveles medios y altos de la atmósfera en el suroeste de Estados Unidos y con las corrientes en chorro polar y subtropical, originando intervalos de chubascos en Baja California y Sonora, y lluvias aisladas en Baja California Sur y Chihuahua. Además, se prevén rachas fuertes de viento y ambiente muy frio en las regiones mencionadas, así como ambiente gélido en zonas serranas de Baja California, Chihuahua y Durango.…]]></description>
       <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-04-675</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-04-676</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 04 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 04 de diciembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 04 de diciembre del 2026
-Emisión: 15:00
+Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-04-12</guid>
