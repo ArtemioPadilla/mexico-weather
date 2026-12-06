@@ -5,9 +5,17 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:22:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:01:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).]]></description>
+      <pubDate>Sat, 05 Dec 2026 22:00:57 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-05-0dd6</guid>
+      <category>Alerta</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 04 DEC 2026: Para esta noche, se prevén lluvias fuertes en la Península de Yucatán</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf</link>
@@ -25,40 +33,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).]]></description>
-      <pubDate>Sat, 05 Dec 2026 16:22:40 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-05-0dd6</guid>
-      <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 677 | 05 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 678 | 05 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS Y CHUBASCOS EN EL NOROESTE, NORTE, SUR Y SURESTE DEL TERRITORIO NACIONAL
+      <description><![CDATA[DURANTE ESTA NOCHE, PERSISTIRÁN LAS CONDICIONES PARA LLUVIAS Y CHUBASCOS EN SONORA, CHIHUAHUA, CHIAPAS, CAMPECHE Y QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 677
+No. Aviso: 678
 Ciudad de México a 05 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-LLUVIAS Y CHUBASCOS EN EL NOROESTE, NORTE, SUR Y SURESTE DEL TERRITORIO NACIONAL
+DURANTE ESTA NOCHE, PERSISTIRÁN LAS CONDICIONES PARA LLUVIAS Y CHUBASCOS EN SONORA, CHIHUAHUA, CHIAPAS, CAMPECHE Y QUINTANA ROO
 
-Este día, el frente frío núm. 11 se desplazará sobre el noroeste y norte de la República Mexicana y originará lluvias y chubascos, descenso de la temperatura y rachas de viento en las regiones mencionadas, además de posible caída de nieve o aguanieve en zonas serranas de Sonora y Chihuahua. Por otra parte, una vaguada en altura sobre el occidente del mar Caribe, un canal de baja presión en el noreste y oriente del país y el ingreso de humedad procedente del océano Pacífico y golfo de México, generarán lluvias e intervalos de chubascos en las regiones mencionadas, además del sureste mexicano y la península de Yucatán. Así mismo, el frente núm. 10 dejará de afectar al país. En el resto del territorio nacional, predominará cielo despejado a parcialmente nublado y sin probabilidad de lluvia.…]]></description>
+Durante esta noche y madrugada del domingo, el frente frío núm. 11 continuará su desplazamiento sobre el noroeste y norte de la República Mexicana, interaccionará con un canal de baja presión extendido sobre esa región y las corrientes en chorro polar y subtropical, ocasionando chubascos en Sonora y Chihuahua, así como lluvias aisladas en Baja California Sur, Sinaloa, Durango, Coahuila y Tamaulipas. Asimismo, se prevé descenso de la temperatura en el norte y noroeste del país con posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).…]]></description>
       <pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-05-677</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-05-678</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 05 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 05 de diciembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 05 de diciembre del 2026
-Emisión: 15:00
+Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-05-12</guid>
