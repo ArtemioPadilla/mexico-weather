@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:57:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -17,12 +17,12 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Vespertino 02 DEC 2026: Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf</link>
-      <description><![CDATA[Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa — Reporte Vespertino del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf]]></description>
-      <pubDate>Sun, 06 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_02</guid>
-      <category>Comunicado</category>
+      <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h en zonas de Coahuila y Nuevo León.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Evento de “Norte” con rachas de 40 a 60 km/h en la costa de Tamaulipas, y rachas de 30 a 50 km/h en la costa de Veracruz (norte).]]></description>
+      <pubDate>Sun, 06 Dec 2026 15:57:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-06-494e</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 679 | 06 de Diciembre del 2026 | Emisión 06:00h</title>
@@ -46,23 +46,23 @@ Para hoy, el frente frío núm. 11 recorrerá el noreste del territorio nacional
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 06 de diciembre del 2026 | Emisión 06:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 06 de diciembre del 2026 | Emisión 15:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 06 de diciembre del 2026
-Emisión: 06:00
+Emisión: 15:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-06-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h: Coah y NL. Temperaturas máximas de 35 a 40 °C: Mich, Gro, Oax, Chis, Camp y Yuc.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h: Coah y NL. Temperaturas máximas de 35 a 40 °C: Mich, Gro, Oax, Chis, Camp y Yuc.]]></description>
-      <pubDate>Sun, 06 Dec 2026 07:40:22 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-06-857d</guid>
-      <category>Alerta</category>
+      <title>📋 SMN Reporte Matutino 06 DEC 2026: Durante este día se prevén lluvias fuertes en regiones de Puebla, Oaxaca y Veracruz</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_06.pdf</link>
+      <description><![CDATA[Durante este día se prevén lluvias fuertes en regiones de Puebla, Oaxaca y Veracruz — Reporte Matutino del 06 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_06.pdf]]></description>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_06</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 05 DEC 2026: Durante este día se prevén lluvias y chubascos en 14 estados de México</title>
