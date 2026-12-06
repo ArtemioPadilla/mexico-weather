@@ -5,22 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:40:35 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
-    <item>
-      <title>⚠️ Alerta SMN: Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).]]></description>
-      <pubDate>Sat, 05 Dec 2026 22:00:57 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-05-0dd6</guid>
-      <category>Alerta</category>
-    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 04 DEC 2026: Para esta noche, se prevén lluvias fuertes en la Península de Yucatán</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf</link>
       <description><![CDATA[Para esta noche, se prevén lluvias fuertes en la Península de Yucatán — Reporte Vespertino del 04 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf]]></description>
-      <pubDate>Sat, 05 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_04</guid>
       <category>Comunicado</category>
     </item>
@@ -28,47 +20,55 @@
       <title>📋 SMN Reporte Vespertino 02 DEC 2026: Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf</link>
       <description><![CDATA[Se prevén lluvias intensas y vientos fuertes en regiones de Chihuahua, Sonora y Sinaloa — Reporte Vespertino del 02 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_02.pdf]]></description>
-      <pubDate>Sat, 05 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_02</guid>
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 678 | 05 de Diciembre del 2026 | Emisión 18:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 679 | 06 de Diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[DURANTE ESTA NOCHE, PERSISTIRÁN LAS CONDICIONES PARA LLUVIAS Y CHUBASCOS EN SONORA, CHIHUAHUA, CHIAPAS, CAMPECHE Y QUINTANA ROO
+      <description><![CDATA[LLUVIAS PUNTUALES FUERTES EN ZONAS DE PUEBLA, OAXACA Y VERACRUZ • ASÍ COMO EVENTO DE NORTE FUERTE DURANTE LA NOCHE EN COSTAS DE TAMAULIPAS Y VERACRUZ
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 678
-Ciudad de México a 05 de Diciembre del 2026.
-Emisión: 18:00h
+No. Aviso: 679
+Ciudad de México a 06 de Diciembre del 2026.
+Emisión: 06:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-DURANTE ESTA NOCHE, PERSISTIRÁN LAS CONDICIONES PARA LLUVIAS Y CHUBASCOS EN SONORA, CHIHUAHUA, CHIAPAS, CAMPECHE Y QUINTANA ROO
+LLUVIAS PUNTUALES FUERTES EN ZONAS DE PUEBLA, OAXACA Y VERACRUZ; ASÍ COMO EVENTO DE NORTE FUERTE DURANTE LA NOCHE EN COSTAS DE TAMAULIPAS Y VERACRUZ
 
-Durante esta noche y madrugada del domingo, el frente frío núm. 11 continuará su desplazamiento sobre el noroeste y norte de la República Mexicana, interaccionará con un canal de baja presión extendido sobre esa región y las corrientes en chorro polar y subtropical, ocasionando chubascos en Sonora y Chihuahua, así como lluvias aisladas en Baja California Sur, Sinaloa, Durango, Coahuila y Tamaulipas. Asimismo, se prevé descenso de la temperatura en el norte y noroeste del país con posible caída de aguanieve o nieve en zonas serranas de Sonora (norte y noreste) y Chihuahua (noroeste).…]]></description>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-05-678</guid>
+Para hoy, el frente frío núm. 11 recorrerá el noreste del territorio nacional, propiciando chubascos en San Luis Potosí y lluvias aisladas en Tamaulipas. La masa de aire frío asociada al frente generará bajas temperaturas sobre la Mesa del Norte, así como fuertes rachas de viento en el noreste del país y durante la noche, iniciará evento de “Norte” con rachas de 40 a 60 km/h en la costa de Tamaulipas y rachas de 30 a 50 km/h en la costa de Veracruz. Por otro lado, el ingreso de humedad proveniente del golfo de México y mar Caribe originará lluvias puntuales fuertes en zonas de Puebla, Oaxaca y Veracruz, chubascos en Querétaro, Hidalgo, Chiapas y Quintana Roo y lluvias aisladas en Guanajuato, Tabasco, Campeche y Yucatán.…]]></description>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-06-679</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 05 de diciembre del 2026 | Emisión 21:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 06 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 05 de diciembre del 2026
-Emisión: 21:00
+Ciudad de México, 06 de diciembre del 2026
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-05-12</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-06-12</guid>
       <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h: Coah y NL. Temperaturas máximas de 35 a 40 °C: Mich, Gro, Oax, Chis, Camp y Yuc.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h: Coah y NL. Temperaturas máximas de 35 a 40 °C: Mich, Gro, Oax, Chis, Camp y Yuc.]]></description>
+      <pubDate>Sun, 06 Dec 2026 07:40:22 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-06-857d</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 05 DEC 2026: Durante este día se prevén lluvias y chubascos en 14 estados de México</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_05.pdf</link>
       <description><![CDATA[Durante este día se prevén lluvias y chubascos en 14 estados de México — Reporte Matutino del 05 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_05.pdf]]></description>
-      <pubDate>Sat, 05 Dec 2026 07:00:00 -0600</pubDate>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_05</guid>
       <category>Comunicado</category>
     </item>
@@ -76,7 +76,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>📋 SMN Reporte Matutino 04 DEC 2026: Se pronostican para este viernes lluvias fuertes en zonas de la península de Yucatán</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_4.pdf</link>
       <description><![CDATA[Se pronostican para este viernes lluvias fuertes en zonas de la península de Yucatán — Reporte Matutino del 04 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_4.pdf]]></description>
-      <pubDate>Sat, 05 Dec 2026 07:00:00 -0600</pubDate>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_4</guid>
       <category>Comunicado</category>
     </item>
@@ -84,7 +84,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>📋 SMN Reporte Matutino 03 DEC 2026: Se pronostican condiciones estables y baja probabilidad de lluvia en gran parte del país</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_03.pdf</link>
       <description><![CDATA[Se pronostican condiciones estables y baja probabilidad de lluvia en gran parte del país — Reporte Matutino del 03 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_03.pdf]]></description>
-      <pubDate>Sat, 05 Dec 2026 07:00:00 -0600</pubDate>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_03</guid>
       <category>Comunicado</category>
     </item>
