@@ -5,9 +5,17 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:57:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:35:56 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h en zonas de Coahuila y Nuevo León.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Evento de “Norte” con rachas de 40 a 60 km/h en la costa de Tamaulipas, y rachas de 30 a 50 km/h en la costa de Veracruz (norte).]]></description>
+      <pubDate>Sun, 06 Dec 2026 21:35:48 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-06-494e</guid>
+      <category>Alerta</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 04 DEC 2026: Para esta noche, se prevén lluvias fuertes en la Península de Yucatán</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_04.pdf</link>
@@ -17,40 +25,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h en zonas de Coahuila y Nuevo León.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” con rachas de 40 a 60 km/h en la costa de Tamaulipas, y rachas de 30 a 50 km/h en la costa de Veracruz (norte).]]></description>
-      <pubDate>Sun, 06 Dec 2026 15:57:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-06-494e</guid>
-      <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 679 | 06 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 680 | 06 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS PUNTUALES FUERTES EN ZONAS DE PUEBLA, OAXACA Y VERACRUZ • ASÍ COMO EVENTO DE NORTE FUERTE DURANTE LA NOCHE EN COSTAS DE TAMAULIPAS Y VERACRUZ
+      <description><![CDATA[ORIGINARÁ LLUVIAS FUERTES EN ZONAS DE PUEBLA, VERACRUZ Y OAXACA
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 679
+No. Aviso: 680
 Ciudad de México a 06 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-LLUVIAS PUNTUALES FUERTES EN ZONAS DE PUEBLA, OAXACA Y VERACRUZ; ASÍ COMO EVENTO DE NORTE FUERTE DURANTE LA NOCHE EN COSTAS DE TAMAULIPAS Y VERACRUZ
+EL FRENTE FRÍO NÚM. 11 ORIGINARÁ LLUVIAS FUERTES EN ZONAS DE PUEBLA, VERACRUZ Y OAXACA
 
-Para hoy, el frente frío núm. 11 recorrerá el noreste del territorio nacional, propiciando chubascos en San Luis Potosí y lluvias aisladas en Tamaulipas. La masa de aire frío asociada al frente generará bajas temperaturas sobre la Mesa del Norte, así como fuertes rachas de viento en el noreste del país y durante la noche, iniciará evento de “Norte” con rachas de 40 a 60 km/h en la costa de Tamaulipas y rachas de 30 a 50 km/h en la costa de Veracruz. Por otro lado, el ingreso de humedad proveniente del golfo de México y mar Caribe originará lluvias puntuales fuertes en zonas de Puebla, Oaxaca y Veracruz, chubascos en Querétaro, Hidalgo, Chiapas y Quintana Roo y lluvias aisladas en Guanajuato, Tabasco, Campeche y Yucatán.…]]></description>
+Durante esta noche y madrugada del lunes, el frente frío núm. 11 continuará su desplazamiento sobre el litoral del golfo de México, interaccionará con un canal de baja presión extendido sobre el suroeste del citado golfo y con la corriente en chorro subtropical, originando lluvias puntuales fuertes en Puebla (norte), Oaxaca (este) y Veracruz (centro y sur); chubascos en San Luis Potosí, Querétaro e Hidalgo, así como lluvias aisladas en Nuevo León y Tamaulipas. La masa de aire frío asociada al frente, generará descenso de temperatura sobre la Mesa del Norte; vientos de 30 a 40 km/h con rachas de 50 a 70 km/h en Coahuila y Nuevo León, así como evento de “Norte” de 20 a 30 km/h con rachas de 40 a 60 km/h en la costa de Tamaulipas y de 10 a 20 km/h con rachas de 30 a 50 km/h en el litoral de Veracruz, además de oleaje de 1.0 a 2.0 metros de altura en costas de ambas entidades.…]]></description>
       <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-06-679</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-06-680</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 06 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 06 de diciembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 06 de diciembre del 2026
-Emisión: 15:00
+Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 06 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-06-12</guid>
