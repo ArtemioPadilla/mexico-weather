@@ -5,22 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:44:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:59:24 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
-    <item>
-      <title>⚠️ Alerta SMN: Frente núm. 11, corriente en chorro subtropical, masa de aire frío y canal de baja presión</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Lluvias puntuales intensas (75 a 150 mm) en: Ver, Chis y Tab. Viento de componente norte con rachas de 60 a 80 km/h en: istmo y golfo de Tehuantepec (Oax y Chis).]]></description>
-      <pubDate>Tue, 08 Dec 2026 20:44:11 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-08-3d00</guid>
-      <category>Alerta</category>
-    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 08 DEC 2026: Para esta noche, se pronostican lluvias intensas para regiones de Veracruz, Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_08.pdf</link>
       <description><![CDATA[Para esta noche, se pronostican lluvias intensas para regiones de Veracruz, Chiapas y Tabasco — Reporte Vespertino del 08 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_08.pdf]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_08</guid>
       <category>Comunicado</category>
     </item>
@@ -28,47 +20,67 @@
       <title>📋 SMN Reporte Vespertino 07 DEC 2026: Para esta noche, se pronostican lluvias intensas para regiones de Veracruz, Oaxaca, Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_07.pdf</link>
       <description><![CDATA[Para esta noche, se pronostican lluvias intensas para regiones de Veracruz, Oaxaca, Chiapas y Tabasco — Reporte Vespertino del 07 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_07.pdf]]></description>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_07</guid>
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 684 | 08 de Diciembre del 2026 | Emisión 18:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 685 | 09 de Diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LUVIAS FUERTES A PUNTUALES INTENSAS EN EL SURESTE DEL PAÍS, INCLUIDA LA PENÍNSULA DE YUCATÁN
+      <description><![CDATA[LLUVIAS MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 684
-Ciudad de México a 08 de Diciembre del 2026.
-Emisión: 18:00h
+No. Aviso: 685
+Ciudad de México a 09 de Diciembre del 2026.
+Emisión: 06:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
 
 
-SE PRONOSTICAN LUVIAS FUERTES A PUNTUALES INTENSAS EN EL SURESTE DEL PAÍS, INCLUIDA LA PENÍNSULA DE YUCATÁN
 
-Durante la noche y madrugada del miércoles; el frente núm. 11 se extenderá con características de estacionario sobre el golfo de México, su interacción con un canal de baja presión sobre el sureste del país, mantendrán probabilidad de lluvias puntuales intensas en Veracruz (sur), Chiapas (norte) y Tabasco (oeste y sur), lluvias muy fuertes en Oaxaca (noreste), lluvias fuertes en Campeche (suroeste y norte), Yucatán (costa) y Quintana Roo. La masa de aire frío asociada al frente mantendrá viento de componente norte con rachas de 60 a 80 km/h en el istmo y golfo de Tehuantepec, y rachas de 40 a 60 km/h disminuyendo en Tabasco y en el sur de Veracruz.…]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-08-684</guid>
+
+LLUVIAS MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
+
+ 
+
+Este día, el frente núm. 11 se mantendrá como estacionario en el golfo de México, al final de la tarde será reforzado por una nueva masa de aire frío que ingresará sobre el norte de la República Mexicana y que se desplazará hacia el sureste del país, lo cual originará un nuevo evento de “Norte” con rachas de 50 a 70 km/h en costas de Tamaulipas y Veracruz (norte), extendiéndose hacia el istmo y golfo de Tehuantepec durante la noche; descenso de temperatura, con heladas durante la madrugada de jueves, en el norte, oriente y centro del país.…]]></description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-09-685</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 08 de diciembre del 2026 | Emisión 18:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 09 de diciembre del 2026 | Emisión 09:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 08 de diciembre del 2026
-Emisión: 18:00
+Ciudad de México, 09 de diciembre del 2026
+Emisión: 09:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-08-12</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-09-12</guid>
       <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: golfo de California, Baja California y Baja California Sur.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: golfo de California, Baja California y Baja California Sur.]]></description>
+      <pubDate>Wed, 09 Dec 2026 10:59:16 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-09-038e</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 09 DEC 2026: Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_09.pdf</link>
+      <description><![CDATA[Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Matutino del 09 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_09.pdf]]></description>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_09</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 08 DEC 2026: Se pronostican para este martes lluvias intensas en regiones de Veracruz, Oaxaca, Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_8.pdf</link>
       <description><![CDATA[Se pronostican para este martes lluvias intensas en regiones de Veracruz, Oaxaca, Chiapas y Tabasco — Reporte Matutino del 08 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_8.pdf]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 -0600</pubDate>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_8</guid>
       <category>Comunicado</category>
     </item>
@@ -76,16 +88,8 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>📋 SMN Reporte Matutino 07 DEC 2026: Se pronostican lluvias intensas en zonas de Veracruz, Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_07.pdf</link>
       <description><![CDATA[Se pronostican lluvias intensas en zonas de Veracruz, Chiapas y Tabasco — Reporte Matutino del 07 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_07.pdf]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 -0600</pubDate>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_07</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 06 DEC 2026: Durante este día se prevén lluvias fuertes en regiones de Puebla, Oaxaca y Veracruz</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_06.pdf</link>
-      <description><![CDATA[Durante este día se prevén lluvias fuertes en regiones de Puebla, Oaxaca y Veracruz — Reporte Matutino del 06 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_06.pdf]]></description>
-      <pubDate>Tue, 08 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_06</guid>
       <category>Comunicado</category>
     </item>
   </channel>
