@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:25:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:49:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Fri, 11 Dec 2026 17:25:02 -0600</pubDate>
+      <pubDate>Fri, 11 Dec 2026 18:48:54 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-11-2a07</guid>
       <category>Alerta</category>
     </item>
@@ -33,38 +33,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 689 | 11 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 690 | 11 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO Y OAXACA
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES INTENSAS EN VERACRUZ, OAXACA, CHIAPAS Y TABASCO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 689
+No. Aviso: 690
 Ciudad de México a 11 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO Y OAXACA
+SE PRONOSTICAN LLUVIAS PUNTUALES INTENSAS EN VERACRUZ, OAXACA, CHIAPAS Y TABASCO
 
- 
-
-Este día, el frente frío núm. 11 se extenderá sobre el oriente de la península de Yucatán, interaccionará con un canal de baja presión en el sureste mexicano, manteniendo las condiciones para lluvias puntuales intensas en zonas de Oaxaca, Veracruz y Tabasco; muy fuertes en Chiapas; fuertes en Campeche y Quintana Roo, e intervalos de chubascos en Yucatán. La masa de aire frío asociada mantendrá el ambiente de muy frío a frío con heladas al amanecer en zonas de la Mesa del Norte, la Mesa Central y el oriente del país; además de evento de “Norte” de fuerte a intenso en el litoral del golfo de México, istmo y golfo de Tehuantepec. Al final del día, el frente frío núm. 11 se desplazará sobre el mar Caribe, mientras que la masa de aire frío asociada modificará sus características térmicas; ambos sistemas dejarán de afectar al país.
-
-
-
-El Servicio Meteorológico Nacional vigila los efectos del frente frío núm.…]]></description>
+Para esta noche y madrugada del sábado, el frente núm. 11 se extenderá sobre el occidente del mar Caribe y dejará de afectar gradualmente al país; a su vez, la masa de aire frío que lo impulsa, en interacción con un canal de baja presión en el sureste mexicano, ocasionará lluvias puntuales intensas en Veracruz (sur), Oaxaca (noreste), Chiapas (noroeste) y Tabasco (oeste), fuertes en Campeche (suroeste) y Quintana Roo (sur) e intervalos de chubascos en Yucatán. De igual forma, persistirá el ambiente frío a muy frío con heladas durante la madrugada del sábado sobre entidades de la Mesa del Norte, la Mesa Central y el oriente del país; además de evento de “Norte” con rachas de 90 a 110 km/h en el istmo y golfo de Tehuantepec; de 50 a 70 km/h en Veracruz y Tabasco; y de 30 a 50 km/h en Campeche, Yucatán y Quintana Roo.…]]></description>
       <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-11-689</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-11-690</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 11 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 11 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 11 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 11 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-11-12</guid>
