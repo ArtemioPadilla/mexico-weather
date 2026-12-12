@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:49:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:29:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Fri, 11 Dec 2026 18:48:54 -0600</pubDate>
+      <pubDate>Fri, 11 Dec 2026 19:28:53 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-11-2a07</guid>
       <category>Alerta</category>
     </item>
