@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:29:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:31:20 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas de 90 a 110 km/h): istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Fri, 11 Dec 2026 19:28:53 -0600</pubDate>
+      <pubDate>Fri, 11 Dec 2026 20:31:08 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-11-2a07</guid>
       <category>Alerta</category>
     </item>
@@ -65,9 +65,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 11 DEC 2026: Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco</title>
+      <title>📋 SMN Reporte Matutino 11 DEC 2026: Se pronostican lluvias intensas para regiones de Veracruz, Tabasco, Oaxaca y Chiapas</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_11.pdf</link>
-      <description><![CDATA[Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco — Reporte Matutino del 11 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_11.pdf]]></description>
+      <description><![CDATA[Se pronostican lluvias intensas para regiones de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Matutino del 11 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_11.pdf]]></description>
       <pubDate>Fri, 11 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_11</guid>
       <category>Comunicado</category>
@@ -78,14 +78,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican para este jueves lluvias torrenciales en regiones de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Matutino del 10 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_10.pdf]]></description>
       <pubDate>Fri, 11 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_10</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 09 DEC 2026: Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_09.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Matutino del 09 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_09.pdf]]></description>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_09</guid>
       <category>Comunicado</category>
     </item>
   </channel>
