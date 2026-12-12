@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:24:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:28:41 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -23,6 +23,14 @@
       <pubDate>Sat, 12 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_10</guid>
       <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Masa de aire frío y corriente en chorro subtropical.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Sonora, Chihuahua, Durango y Zacatecas.]]></description>
+      <pubDate>Sat, 12 Dec 2026 12:28:32 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-12-0aac</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Comunicado 12 DEC 2026: Para hoy se prevén lluvias fuertes en Quintana Roo y chubascos en Durango, Sinaloa, Nayarit, Chiapas, Campeche y Yucat�...</title>
@@ -52,23 +60,15 @@ Para hoy, la masa de aire frío asociada al frente núm. 11, se moverá hacia el
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 12 de diciembre del 2026 | Emisión 09:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 12 de diciembre del 2026 | Emisión 12:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 12 de diciembre del 2026
-Emisión: 09:00
+Emisión: 12:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sat, 12 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-12-12</guid>
       <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Masa de aire frío y corriente en chorro subtropical.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Sonora, Chihuahua, Durango y Zacatecas.]]></description>
-      <pubDate>Sat, 12 Dec 2026 11:23:53 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-12-0aac</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 11 DEC 2026: Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco</title>
