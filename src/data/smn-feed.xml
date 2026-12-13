@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:32:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:24:23 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -64,6 +64,14 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
+      <title>⚠️ Alerta SMN: Temperaturas máximas de 35 a 40 °C: Jalisco, Colima, Michoacán, Guerrero, Oaxaca y Chiapas.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h con tolvaneras: Baja California, Sonora, Chihuahua, Durango, Zacatecas, San Luis Potosí, Coahuila y Nuevo León.]]></description>
+      <pubDate>Sun, 13 Dec 2026 07:24:15 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-13-9113</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
       <title>📋 SMN Reporte Matutino 11 DEC 2026: Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_11.pdf</link>
       <description><![CDATA[Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco — Reporte Matutino del 11 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_11.pdf]]></description>
@@ -78,14 +86,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <pubDate>Sun, 13 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_10</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Temperaturas máximas de 35 a 40 °C: Jalisco, Colima, Michoacán, Guerrero, Oaxaca y Chiapas.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h con tolvaneras: Baja California, Sonora, Chihuahua, Durango, Zacatecas, San Luis Potosí, Coahuila y Nuevo León.]]></description>
-      <pubDate>Sun, 13 Dec 2026 06:32:33 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-13-9113</guid>
-      <category>Alerta</category>
     </item>
   </channel>
 </rss>
