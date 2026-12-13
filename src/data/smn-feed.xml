@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:25:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:25:05 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -53,11 +53,11 @@ Este día, el nuevo frente frío núm. 12 y su masa de aire frío asociada, se d
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 13 de diciembre del 2026 | Emisión 06:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 13 de diciembre del 2026 | Emisión 09:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 13 de diciembre del 2026
-Emisión: 06:00
+Emisión: 09:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 13 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-13-12</guid>
@@ -67,7 +67,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas máximas de 35 a 40 °C: Jalisco, Colima, Michoacán, Guerrero, Oaxaca y Chiapas.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h con tolvaneras: Baja California, Sonora, Chihuahua, Durango, Zacatecas, San Luis Potosí, Coahuila y Nuevo León.]]></description>
-      <pubDate>Sun, 13 Dec 2026 08:25:12 -0600</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:24:56 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-13-9113</guid>
       <category>Alerta</category>
     </item>
