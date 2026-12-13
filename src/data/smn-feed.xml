@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:23:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:53:12 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de 40 a 50 km/h con rachas de 60 a 80 km/h con posibles tolvaneras en zonas de Sonora, Chihuahua, Durango y Zacatecas.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h con posibles tolvaneras en zonas de Sonora, Chihuahua, Durango y Zacatecas.]]></description>
-      <pubDate>Sat, 12 Dec 2026 17:23:27 -0600</pubDate>
+      <pubDate>Sat, 12 Dec 2026 18:53:02 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-12-2e3b</guid>
       <category>Alerta</category>
     </item>
@@ -41,30 +41,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 691 | 12 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 692 | 12 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE QUINTANA ROO Y CHUBASCOS EN ZONAS DE SINALOA, DURANGO, NAYARIT, CHIAPAS, CAMPECHE Y YUCATÁN
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 691
+No. Aviso: 692
 Ciudad de México a 12 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE QUINTANA ROO Y CHUBASCOS EN ZONAS DE SINALOA, DURANGO, NAYARIT, CHIAPAS, CAMPECHE Y YUCATÁN
+EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE QUINTANA ROO
 
-Para hoy, la masa de aire frío asociada al frente núm. 11, se moverá hacia el oriente, permitiendo un gradual ascenso de las temperaturas vespertinas en la Mesa del Norte, la Mesa Central y el oriente del país; no obstante, propiciará viento de componente norte en el istmo y golfo de Tehuantepec, además de ambiente frío a muy frío con heladas al amanecer en zonas altas del norte, centro y oriente del país. A su vez, el ingreso de aire húmedo del océano Pacífico, golfo de México y mar Caribe, en interacción con la corriente en chorro subtropical sobre el norte del país ocasionarán lluvias puntuales fuertes en Quintana Roo; así como chubascos en Sinaloa, Durango, Nayarit, Chiapas, Campeche y Yucatán; y lluvias aisladas en Jalisco, Colima, Michoacán, Guerrero, Oaxaca, Puebla, Veracruz y Tabasco.…]]></description>
+En el transcurso de esta noche y madrugada del domingo, la masa de aire frío asociada al frente núm. 11 se desplazará hacia el oriente, modificando sus características térmicas, sin embargo, mantendrá el ambiente frío a muy frío durante la noche, con heladas en la madrugada. Además, seguirá el viento de componente norte con rachas de 50 a 70 km/h en el istmo y golfo de Tehuantepec; viento del este de 20 a 30 km/h con rachas de 40 a 60 km/h en Campeche, Yucatán y Quintana Roo; y oleaje de 1.5 a 2.5 metros de altura en la costa de Quintana Roo.…]]></description>
       <pubDate>Sat, 12 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-12-691</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-12-692</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 12 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 12 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 12 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sat, 12 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-12-12</guid>
