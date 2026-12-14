@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:24:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:53:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de 30 a 40 km/h con rachas de 50 a 70 km/h y tolvaneras en zonas de Baja California, Sonora, Chihuahua, Durango, Zacatecas, San Luis Potosí, Coahuila y Nuevo León.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 30 a 40 km/h con rachas de 50 a 70 km/h y tolvaneras en zonas de Baja California, Sonora, Chihuahua, Durango, Zacatecas, San Luis Potosí, Coahuila y Nuevo León.]]></description>
-      <pubDate>Sun, 13 Dec 2026 17:24:19 -0600</pubDate>
+      <pubDate>Sun, 13 Dec 2026 18:53:03 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-13-d824</guid>
       <category>Alerta</category>
     </item>
@@ -49,31 +49,31 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 693 | 13 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 694 | 13 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
+      <description><![CDATA[PARA ESTA NOCHE SE PREVÉ LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 693
+No. Aviso: 694
 Ciudad de México a 13 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
 
-LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
+  PARA ESTA NOCHE SE PREVÉ LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
 
-Este día, el nuevo frente frío núm. 12 y su masa de aire frío asociada, se desplazarán sobre el norte y noreste del territorio nacional, en interacción con las corrientes en chorro polar y subtropical y una vaguada en niveles medios y altos de la atmósfera, ocasionarán vientos fuertes a muy fuertes con posibles tolvaneras en dichas regiones, además del noroeste del país. Asimismo, se pronostican intervalos de chubascos en Nuevo León y Tamaulipas, así como lluvias aisladas en Chihuahua, Durango y Sinaloa. Durante la madrugada del lunes, la masa de aire frío ingresará al golfo de México y generará evento de “Norte” con rachas de 60 a 80 km/h en Tamaulipas y el norte de Veracruz. Por otra parte, el ingreso de humedad del océano Pacífico, golfo de México y mar Caribe ocasionará lluvias y chubascos en estados del occidente, sur y sureste del territorio nacional, incluida la península de Yucatán.…]]></description>
+Para esta noche y madrugada del lunes, el nuevo frente frío núm. 12 y la masa de aire frío que le da impulso, se desplazarán sobre el norte y noreste del territorio nacional, en interacción con las corrientes en chorro polar y subtropical y una vaguada en niveles medios y altos de la atmósfera, ocasionarán vientos fuertes a muy fuertes dichas regiones y en el noroeste del país. Asimismo, se prevén intervalos de chubascos en Nuevo León y Tamaulipas, así como lluvias aisladas en Chihuahua, Durango y Sinaloa. Durante la madrugada del lunes, la masa de aire frío ingresará sobre el noroeste del golfo de México, generando evento de “Norte” con rachas de 60 a 80 km/h en Tamaulipas.…]]></description>
       <pubDate>Sun, 13 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-13-693</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-13-694</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 13 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 13 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 13 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 13 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-13-12</guid>
