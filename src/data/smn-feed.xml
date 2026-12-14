@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:27:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:28:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -66,7 +66,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Evento de “Norte” (rachas 80 a 100 km/h): Tamps y Ver; y en la madrugada del martes: istmo/golfo Tehuantepec (Oax y Chis).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas 80 a 100 km/h): Tamps y Ver; y en la madrugada del martes: istmo/golfo Tehuantepec (Oax y Chis).]]></description>
-      <pubDate>Mon, 14 Dec 2026 09:27:29 -0600</pubDate>
+      <pubDate>Mon, 14 Dec 2026 10:27:53 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-14-1eaf</guid>
       <category>Alerta</category>
     </item>
