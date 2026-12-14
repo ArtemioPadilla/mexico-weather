@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:35:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -14,14 +14,6 @@
       <description><![CDATA[Se pronostican lluvias intensas para regiones de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Vespertino del 11 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_11.pdf]]></description>
       <pubDate>Mon, 14 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_11</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Vespertino 10 DEC 2026: Se pronostican lluvias torrenciales para regiones de Veracruz, Tabasco, Oaxaca y Chiapas, durante las siguientes horas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_10.pdf</link>
-      <description><![CDATA[Se pronostican lluvias torrenciales para regiones de Veracruz, Tabasco, Oaxaca y Chiapas, durante las siguientes horas — Reporte Vespertino del 10 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_10.pdf]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_10</guid>
       <category>Comunicado</category>
     </item>
     <item>
@@ -41,15 +33,42 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 14 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 695 | 14 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PREVÉN LLUVIAS PUNTUALES INTENSAS EN ZONAS DE VERACRUZ Y TABASCO, EVENTO DE • CON RACHAS DE VIENTO MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, LA PENÍNSULA DE YUCATÁN Y EL ISTMO Y GOLFO DE TEHUANTEPEC
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 695
+Ciudad de México a 14 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PREVÉN LLUVIAS PUNTUALES INTENSAS EN ZONAS DE VERACRUZ Y TABASCO, EVENTO DE “NORTE” CON RACHAS DE VIENTO MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, LA PENÍNSULA DE YUCATÁN Y EL ISTMO Y GOLFO DE TEHUANTEPEC
+
+Para hoy, el frente frío núm. 12 se desplazará sobre el golfo de México, y en interacción con las corrientes en chorro polar y subtropical, ocasionarán lluvias puntuales intensas en zonas de Veracruz y Tabasco; puntuales muy fuertes en zonas de Puebla, Oaxaca, Chiapas y Yucatán; lluvias puntuales fuertes en zonas de Campeche y Quintana Roo; así como lluvias aisladas y chubascos en entidades del centro y noreste del país. Asimismo, la masa de aire frío asociada al sistema frontal ocasionará descenso de temperatura en el norte, centro y oriente del país, además, evento de “Norte” muy fuerte a intenso en el litoral del golfo de México, península de Yucatán, e istmo y golfo de Tehuantepec.…]]></description>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-14-695</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 14 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 14 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-14-12</guid>
       <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 14 DEC 2026: Se pronostican lluvias intensas en zonas de Veracruz y Tabasco</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_14.pdf</link>
+      <description><![CDATA[Se pronostican lluvias intensas en zonas de Veracruz y Tabasco — Reporte Matutino del 14 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_14.pdf]]></description>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_14</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 11 DEC 2026: Se pronostican para este viernes lluvias intensas en regiones de Veracruz, Oaxaca y Tabasco</title>
@@ -60,32 +79,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: En zonas serranas de Baja California, Chihuahua y Durango.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” (rachas 80 a 100 km/h): Tamps y Ver; y en la madrugada del martes: istmo/golfo Tehuantepec (Oax y Chis).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: En zonas serranas de Baja California, Chihuahua y Durango.]]></description>
-      <pubDate>Mon, 14 Dec 2026 05:27:50 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-14-ed62</guid>
+      <description><![CDATA[Evento de “Norte” (rachas 80 a 100 km/h): Tamps y Ver; y en la madrugada del martes: istmo/golfo Tehuantepec (Oax y Chis).]]></description>
+      <pubDate>Mon, 14 Dec 2026 06:35:47 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-14-1eaf</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 694 | 13 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[PARA ESTA NOCHE SE PREVÉ LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
-
----
-Pronóstico Meteorológico General
-No. Aviso: 694
-Ciudad de México a 13 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-
-  PARA ESTA NOCHE SE PREVÉ LLUVIAS CON CHUBASCOS EN NUEVO LEÓN, TAMAULIPAS Y QUINTANA ROO
-
-Para esta noche y madrugada del lunes, el nuevo frente frío núm. 12 y la masa de aire frío que le da impulso, se desplazarán sobre el norte y noreste del territorio nacional, en interacción con las corrientes en chorro polar y subtropical y una vaguada en niveles medios y altos de la atmósfera, ocasionarán vientos fuertes a muy fuertes dichas regiones y en el noroeste del país. Asimismo, se prevén intervalos de chubascos en Nuevo León y Tamaulipas, así como lluvias aisladas en Chihuahua, Durango y Sinaloa. Durante la madrugada del lunes, la masa de aire frío ingresará sobre el noroeste del golfo de México, generando evento de “Norte” con rachas de 60 a 80 km/h en Tamaulipas.…]]></description>
-      <pubDate>Sun, 13 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-13-694</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
