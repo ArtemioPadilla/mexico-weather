@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:25:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:48:51 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Lluvias intensas (75 a 150 mm): zonas de Veracruz (sur), Chiapas (norte) y Tabasco (oeste y sur).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de "Norte" con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Mon, 14 Dec 2026 17:25:04 -0600</pubDate>
+      <pubDate>Mon, 14 Dec 2026 18:48:43 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-14-63e0</guid>
       <category>Alerta</category>
     </item>
@@ -41,30 +41,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 695 | 14 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 696 | 14 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PREVÉN LLUVIAS PUNTUALES INTENSAS EN ZONAS DE VERACRUZ Y TABASCO, EVENTO DE • CON RACHAS DE VIENTO MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, LA PENÍNSULA DE YUCATÁN Y EL ISTMO Y GOLFO DE TEHUANTEPEC
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS EN EL SURESTE DEL PAÍS, ASÍ COMO EVENTO DE • CON RACHAS MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, PENÍNSULA DE YUCATÁN, ISTMO Y GOLFO DE TEHUANTEPEC
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 695
+No. Aviso: 696
 Ciudad de México a 14 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PREVÉN LLUVIAS PUNTUALES INTENSAS EN ZONAS DE VERACRUZ Y TABASCO, EVENTO DE “NORTE” CON RACHAS DE VIENTO MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, LA PENÍNSULA DE YUCATÁN Y EL ISTMO Y GOLFO DE TEHUANTEPEC
 
-Para hoy, el frente frío núm. 12 se desplazará sobre el golfo de México, y en interacción con las corrientes en chorro polar y subtropical, ocasionarán lluvias puntuales intensas en zonas de Veracruz y Tabasco; puntuales muy fuertes en zonas de Puebla, Oaxaca, Chiapas y Yucatán; lluvias puntuales fuertes en zonas de Campeche y Quintana Roo; así como lluvias aisladas y chubascos en entidades del centro y noreste del país. Asimismo, la masa de aire frío asociada al sistema frontal ocasionará descenso de temperatura en el norte, centro y oriente del país, además, evento de “Norte” muy fuerte a intenso en el litoral del golfo de México, península de Yucatán, e istmo y golfo de Tehuantepec.…]]></description>
+SE PRONOSTICAN LLUVIAS INTENSAS EN EL SURESTE DEL PAÍS, ASÍ COMO EVENTO DE “NORTE” CON RACHAS MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, PENÍNSULA DE YUCATÁN, ISTMO Y GOLFO DE TEHUANTEPEC
+
+
+Para esta noche y madrugada del martes, el frente frío núm. 12 continuará su recorrido por el suroeste del golfo de México y península de Yucatán, propiciando lluvias puntuales intensas en zonas de Veracruz, Chiapas y Tabasco; lluvias muy fuertes en zonas de Puebla, Oaxaca, Campeche y Yucatán; así como lluvias fuertes en zonas de Quintana Roo. Además, la masa de aire frío asociada al sistema frontal ocasionará un descenso de temperatura en el norte, centro y oriente del país, así como un evento de “Norte” con rachas de 80 a 100 km/h y oleaje de 2.5 a 3.5 metros de altura en las costas de Tamaulipas, Veracruz, así como el istmo y golfo de Tehuantepec; y con rachas de 60 a 80 km/h y oleaje 1.5 a 2.5 metros de altura en costas de Tabasco, Campeche y Yucatán.…]]></description>
       <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-14-695</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-14-696</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 14 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 14 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 14 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-14-12</guid>
