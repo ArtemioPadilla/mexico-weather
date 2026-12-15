@@ -5,16 +5,24 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:29:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
-      <title>⚠️ Alerta SMN: Lluvias intensas (75 a 150 mm): zonas de Veracruz (sur), Chiapas (norte) y Tabasco (oeste y sur).</title>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas en zonas serranas de Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de "Norte" con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Mon, 14 Dec 2026 22:30:07 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-14-63e0</guid>
+      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en Tamaulipas, Veracruz, istmo y golfo de Tehuantepec (Oaxaca y Chiapas)]]></description>
+      <pubDate>Mon, 14 Dec 2026 23:29:03 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-14-8111</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 14 DEC 2026: Se pronostican lluvias intensas para regiones de Veracruz, Tabasco y Chiapas, y muy fuertes en Puebla y la península de...</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_14.pdf</link>
+      <description><![CDATA[Se pronostican lluvias intensas para regiones de Veracruz, Tabasco y Chiapas, y muy fuertes en Puebla y la península de... — Reporte Vespertino del 14 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_14.pdf]]></description>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_14</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Vespertino 11 DEC 2026: Se pronostican lluvias intensas para regiones de Veracruz, Tabasco, Oaxaca y Chiapas</title>
@@ -73,9 +81,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 14 DEC 2026: Se pronostican lluvias intensas para regiones de Veracruz, Tabasco y Chiapas, y muy fuertes en Puebla y la península de...</title>
+      <title>📋 SMN Reporte Matutino 14 DEC 2026: Se pronostican lluvias intensas en zonas de Veracruz y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_14.pdf</link>
-      <description><![CDATA[Se pronostican lluvias intensas para regiones de Veracruz, Tabasco y Chiapas, y muy fuertes en Puebla y la península de... — Reporte Matutino del 14 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_14.pdf]]></description>
+      <description><![CDATA[Se pronostican lluvias intensas en zonas de Veracruz y Tabasco — Reporte Matutino del 14 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_14.pdf]]></description>
       <pubDate>Mon, 14 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_14</guid>
       <category>Comunicado</category>
