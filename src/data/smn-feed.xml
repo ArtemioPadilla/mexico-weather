@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:26:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:34:58 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -41,11 +41,38 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 15 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 697 | 15 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[LLUVIAS INTENSAS EN ZONAS DE OAXACA, CHIAPAS, VERACRUZ, TABASCO Y CAMPECHE
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 697
+Ciudad de México a 15 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+ 
+
+LLUVIAS INTENSAS EN ZONAS DE OAXACA, CHIAPAS, VERACRUZ, TABASCO Y CAMPECHE
+
+ 
+
+Este día, el frente frío núm. 12 recorrerá el sureste del país y la península de Yucatán, propiciando lluvias puntuales intensas en zonas de Veracruz, Oaxaca, Chiapas, Tabasco y Campeche; así como lluvias muy fuertes en zonas de Puebla, Yucatán y Quintana Roo. Durante la noche, el frente frio ingresará al mar Caribe dejando de afectar al país. Al mismo tiempo, la masa de aire frío asociada continuará generando evento de “Norte” con rachas de 90 a 110 km/h y oleaje de 3.0 a 4.0 metros de altura en el istmo y golfo de Tehuantepec; rachas de 60 a 80 km/h y oleaje entre los 2.0 y 3.5 metros de altura en costas de Veracruz, Tabasco, Campeche, Yucatán y Quintana Roo; y rachas de 40 a 60 km/h y oleaje de 1.0 a 2.0 metros de altura en la costa de Tamaulipas. Así mismo, el ingreso de humedad generado por la corriente en chorro subtropical ocasionará lluvias en estados del occidente y centro del país.
+
+ 
+
+…]]></description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-15-697</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 15 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 15 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-15-12</guid>
@@ -60,33 +87,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas en zonas serranas de Chihuahua y Durango.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en Tamaulipas, Veracruz, istmo y golfo de Tehuantepec (Oaxaca y Chiapas)]]></description>
-      <pubDate>Tue, 15 Dec 2026 05:26:29 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-15-8111</guid>
+      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Tue, 15 Dec 2026 06:34:48 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-15-db61</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 696 | 14 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS EN EL SURESTE DEL PAÍS, ASÍ COMO EVENTO DE • CON RACHAS MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, PENÍNSULA DE YUCATÁN, ISTMO Y GOLFO DE TEHUANTEPEC
-
----
-Pronóstico Meteorológico General
-No. Aviso: 696
-Ciudad de México a 14 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-
-SE PRONOSTICAN LLUVIAS INTENSAS EN EL SURESTE DEL PAÍS, ASÍ COMO EVENTO DE “NORTE” CON RACHAS MUY FUERTES A INTENSAS EN EL LITORAL DEL GOLFO DE MÉXICO, PENÍNSULA DE YUCATÁN, ISTMO Y GOLFO DE TEHUANTEPEC
-
-
-Para esta noche y madrugada del martes, el frente frío núm. 12 continuará su recorrido por el suroeste del golfo de México y península de Yucatán, propiciando lluvias puntuales intensas en zonas de Veracruz, Chiapas y Tabasco; lluvias muy fuertes en zonas de Puebla, Oaxaca, Campeche y Yucatán; así como lluvias fuertes en zonas de Quintana Roo. Además, la masa de aire frío asociada al sistema frontal ocasionará un descenso de temperatura en el norte, centro y oriente del país, así como un evento de “Norte” con rachas de 80 a 100 km/h y oleaje de 2.5 a 3.5 metros de altura en las costas de Tamaulipas, Veracruz, así como el istmo y golfo de Tehuantepec; y con rachas de 60 a 80 km/h y oleaje 1.5 a 2.5 metros de altura en costas de Tabasco, Campeche y Yucatán.…]]></description>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-14-696</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
