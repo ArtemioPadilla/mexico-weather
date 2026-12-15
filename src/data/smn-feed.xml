@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:29:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:32:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -63,7 +63,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas en zonas serranas de Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en Tamaulipas, Veracruz, istmo y golfo de Tehuantepec (Oaxaca y Chiapas)]]></description>
-      <pubDate>Tue, 15 Dec 2026 01:29:43 -0600</pubDate>
+      <pubDate>Tue, 15 Dec 2026 02:32:04 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-15-8111</guid>
       <category>Alerta</category>
     </item>
