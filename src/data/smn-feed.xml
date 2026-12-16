@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:23:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:22:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -28,7 +28,7 @@
       <title>⚠️ Alerta SMN: Frente núm. 12 y masa de aire frío; corriente en chorro subtropical</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Rachas de viento de componente norte de 70 a 90 km/h en: istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Wed, 16 Dec 2026 15:23:46 -0600</pubDate>
+      <pubDate>Wed, 16 Dec 2026 16:22:03 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-16-e19d</guid>
       <category>Alerta</category>
     </item>
