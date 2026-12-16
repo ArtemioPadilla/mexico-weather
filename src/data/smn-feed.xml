@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:25:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:41:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Tue, 15 Dec 2026 17:25:33 -0600</pubDate>
+      <pubDate>Tue, 15 Dec 2026 18:41:08 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-15-db61</guid>
       <category>Alerta</category>
     </item>
@@ -33,55 +33,42 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>📋 SMN Comunicado 12 DEC 2026: Para hoy se prevén lluvias fuertes en Quintana Roo y chubascos en Durango, Sinaloa, Nayarit, Chiapas, Campeche y Yucat�...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_12.pdf</link>
-      <description><![CDATA[Para hoy se prevén lluvias fuertes en Quintana Roo y chubascos en Durango, Sinaloa, Nayarit, Chiapas, Campeche y Yucat�... — Comunicado del 12 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_12.pdf]]></description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_12</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 697 | 15 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 698 | 15 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS INTENSAS EN ZONAS DE OAXACA, CHIAPAS, VERACRUZ, TABASCO Y CAMPECHE
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES TORRENCIALES EN TABASCO Y CHIAPAS
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 697
+No. Aviso: 698
 Ciudad de México a 15 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-LLUVIAS INTENSAS EN ZONAS DE OAXACA, CHIAPAS, VERACRUZ, TABASCO Y CAMPECHE
+SE PRONOSTICAN LLUVIAS PUNTUALES TORRENCIALES EN TABASCO Y CHIAPAS
 
- 
 
-Este día, el frente frío núm. 12 recorrerá el sureste del país y la península de Yucatán, propiciando lluvias puntuales intensas en zonas de Veracruz, Oaxaca, Chiapas, Tabasco y Campeche; así como lluvias muy fuertes en zonas de Puebla, Yucatán y Quintana Roo. Durante la noche, el frente frio ingresará al mar Caribe dejando de afectar al país. Al mismo tiempo, la masa de aire frío asociada continuará generando evento de “Norte” con rachas de 90 a 110 km/h y oleaje de 3.0 a 4.0 metros de altura en el istmo y golfo de Tehuantepec; rachas de 60 a 80 km/h y oleaje entre los 2.0 y 3.5 metros de altura en costas de Veracruz, Tabasco, Campeche, Yucatán y Quintana Roo; y rachas de 40 a 60 km/h y oleaje de 1.0 a 2.0 metros de altura en la costa de Tamaulipas. Así mismo, el ingreso de humedad generado por la corriente en chorro subtropical ocasionará lluvias en estados del occidente y centro del país.
-
- 
-
-…]]></description>
+Durante la noche y madrugada del miércoles, el frente frío núm. 12 se desplazará sobre la península de Yucatán y alcanzará el occidente del mar Caribe, mantendrá lluvias puntuales torrenciales en zonas Chiapas (norte y oriente), Tabasco (sur y occidente); así como lluvias puntuales intensas en zonas de Veracruz (sur), Oaxaca (norte), Campeche (norte, centro y sur), Yucatán y Quintana Roo (norte y centro); en tanto que, en Hidalgo, Puebla y Tlaxcala, se prevén lluvias con intervalos de chubascos. Por su parte, la masa de aire frío que impulsa al sistema frontal mantendrá ambiente frío a muy frío, con heladas en la Mesa del Norte, la Mesa Central y el oriente del país; de igual forma se mantendrá el evento de “Norte” con rachas de 90 a 110 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas); así como rachas de 60 a 80 km/h en Veracruz (centro y sur), Tabasco, Campeche, Yucatán y Quintana Roo.…]]></description>
       <pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-15-697</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-15-698</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 15 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 15 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 15 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Tue, 15 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-15-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 15 DEC 2026: Hoy, el frente frío número 12 originará lluvias intensas en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Campeche</title>
+      <title>📋 SMN Reporte Matutino 15 DEC 2026: Esta noche se prevén lluvias torrenciales en regiones de Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_15.pdf</link>
-      <description><![CDATA[Hoy, el frente frío número 12 originará lluvias intensas en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Campeche — Reporte Matutino del 15 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_15.pdf]]></description>
+      <description><![CDATA[Esta noche se prevén lluvias torrenciales en regiones de Chiapas y Tabasco — Reporte Matutino del 15 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_15.pdf]]></description>
       <pubDate>Tue, 15 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_15</guid>
       <category>Comunicado</category>
