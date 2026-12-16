@@ -5,9 +5,17 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:22:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Frente núm. 12 y masa de aire frío; corriente en chorro subtropical</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Rachas de viento de componente norte de 70 a 90 km/h en: istmo y golfo de Tehuantepec]]></description>
+      <pubDate>Wed, 16 Dec 2026 17:22:19 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-16-e19d</guid>
+      <category>Alerta</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 15 DEC 2026: Esta noche se prevén lluvias torrenciales en regiones de Chiapas y Tabasco</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_15.pdf</link>
@@ -23,14 +31,6 @@
       <pubDate>Wed, 16 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_14</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Frente núm. 12 y masa de aire frío; corriente en chorro subtropical</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Rachas de viento de componente norte de 70 a 90 km/h en: istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Wed, 16 Dec 2026 16:22:03 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-16-e19d</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 699 | 16 de Diciembre del 2026 | Emisión 06:00h</title>
