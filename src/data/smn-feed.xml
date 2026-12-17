@@ -5,9 +5,17 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:22:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:22:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:22:47 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-17-db61</guid>
+      <category>Alerta</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 16 DEC 2026: Se pronostican lluvias muy fuertes en regiones de Quintana Roo y fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_16.pdf</link>
@@ -23,14 +31,6 @@
       <pubDate>Thu, 17 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_15</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Thu, 17 Dec 2026 16:22:48 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-17-db61</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 701 | 17 de Diciembre del 2026 | Emisión 06:00h</title>
