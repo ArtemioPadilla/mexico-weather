@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:24:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -60,7 +60,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Thu, 17 Dec 2026 07:25:23 -0600</pubDate>
+      <pubDate>Thu, 17 Dec 2026 08:24:06 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-17-e70b</guid>
       <category>Alerta</category>
     </item>
