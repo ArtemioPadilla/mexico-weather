@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:22:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:26:31 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -33,11 +33,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 17 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 701 | 17 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[LLUVIAS MUY FUERTES EN ZONAS DE VERACRUZ, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 701
+Ciudad de México a 17 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+ 
+
+LLUVIAS MUY FUERTES EN ZONAS DE VERACRUZ, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+
+Este día, el nuevo frente frío núm. 13 se desplazará rápidamente sobre el noreste del país y el litoral del golfo de México, interaccionará con un canal de baja presión extendido sobre el occidente de dicho golfo, y ocasionarán lluvias puntuales muy fuertes en zonas de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo; así como chubascos y lluvias fuertes en el noreste, oriente y sureste de la República Mexicana, incluida la península de Yucatán. La masa de aire frío asociada al frente mantendrá ambiente frío a muy frío en el norte, centro y oriente de México, así como evento de “Norte” intenso en el istmo y golfo de Tehuantepec, y fuerte en el litoral del golfo de México y la península de Yucatán. Por otra parte, se establecerá un río atmosférico sobre el occidente del territorio nacional e incrementará la probabilidad de lluvias en esa región. En el resto de la República Mexicana, dominará c…]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-17-701</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 17 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 17 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-17-12</guid>
@@ -60,33 +81,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.]]></description>
-      <pubDate>Thu, 17 Dec 2026 05:22:29 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-17-e25a</guid>
+      <description><![CDATA[Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Thu, 17 Dec 2026 06:26:22 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-17-e70b</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 700 | 16 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN QUINTANA ROO
-
----
-Pronóstico Meteorológico General
-No. Aviso: 700
-Ciudad de México a 16 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- 
-
-SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN QUINTANA ROO
-
-Durante esta noche y madrugada del jueves, el frente núm. 12 se extenderá sobre el occidente del mar Caribe y propiciará lluvias puntuales muy fuertes en Quintana Roo (costa y sur). La masa de aire frío que impulsa al frente y un canal de baja presión sobre el sureste mexicano ocasionarán lluvias puntuales fuertes en zonas de Veracruz (sur), Oaxaca (noreste), Chiapas (norte) y Tabasco (oeste y sur), y lluvias con intervalos de chubascos en Campeche y Yucatán, además de viento de componente norte con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec; rachas de 40 a 60 km/h en la costa de Quintana Roo y vientos con rachas de 30 a 50 km/h en las costas de Tabasco, Campeche y Yucatán. Por otro lado, un nuevo frente frío (núm. 13) y su masa de aire frío asociada se aproximarán a la frontera norte del país y originarán vientos con rachas de 30 a 50 km/h en Chihuahua y Coahuila.…]]></description>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-16-700</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
