@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:22:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:23:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -23,6 +23,14 @@
       <pubDate>Thu, 17 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_15</guid>
       <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Thu, 17 Dec 2026 12:23:32 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-17-e70b</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 701 | 17 de Diciembre del 2026 | Emisión 06:00h</title>
@@ -46,23 +54,15 @@ Este día, el nuevo frente frío núm. 13 se desplazará rápidamente sobre el n
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 17 de diciembre del 2026 | Emisión 09:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 17 de diciembre del 2026 | Emisión 12:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 17 de diciembre del 2026
-Emisión: 09:00
+Emisión: 12:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-17-12</guid>
       <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 50 a 60 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Thu, 17 Dec 2026 11:22:42 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-17-e70b</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 17 DEC 2026: Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo</title>
