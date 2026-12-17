@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:22:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:38:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Frente núm. 12 y masa de aire frío; corriente en chorro subtropical</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Rachas de viento de componente norte de 70 a 90 km/h en: istmo y golfo de Tehuantepec]]></description>
-      <pubDate>Wed, 16 Dec 2026 17:22:19 -0600</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:38:51 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-16-e19d</guid>
       <category>Alerta</category>
     </item>
@@ -33,32 +33,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 699 | 16 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 700 | 16 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 699
+No. Aviso: 700
 Ciudad de México a 16 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN QUINTANA ROO
 
-Para hoy, el frente núm. 12 se extenderá sobre el occidente del mar Caribe; originará lluvias puntuales fuertes en Quintana Roo. La masa de aire frío asociada se moverá al este favoreciendo un ligero ascenso de las temperaturas diurnas en la Mesa del Norte, la Mesa Central y el oriente del país; durante la mañana y noche, el ambiente continuará siendo frío a muy frío, con heladas en la madrugada. Asimismo, se pronostica viento de componente norte con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec; rachas de 40 a 60 km/h en la costa de Quintana Roo, y con rachas de 30 a 50 km/h en las costas de Tabasco, Campeche y Yucatán.…]]></description>
+Durante esta noche y madrugada del jueves, el frente núm. 12 se extenderá sobre el occidente del mar Caribe y propiciará lluvias puntuales muy fuertes en Quintana Roo (costa y sur). La masa de aire frío que impulsa al frente y un canal de baja presión sobre el sureste mexicano ocasionarán lluvias puntuales fuertes en zonas de Veracruz (sur), Oaxaca (noreste), Chiapas (norte) y Tabasco (oeste y sur), y lluvias con intervalos de chubascos en Campeche y Yucatán, además de viento de componente norte con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec; rachas de 40 a 60 km/h en la costa de Quintana Roo y vientos con rachas de 30 a 50 km/h en las costas de Tabasco, Campeche y Yucatán. Por otro lado, un nuevo frente frío (núm. 13) y su masa de aire frío asociada se aproximarán a la frontera norte del país y originarán vientos con rachas de 30 a 50 km/h en Chihuahua y Coahuila.…]]></description>
       <pubDate>Wed, 16 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-16-699</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-16-700</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 16 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 16 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 16 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Wed, 16 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-16-12</guid>
