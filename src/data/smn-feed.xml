@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:27:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:23:47 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -22,14 +22,6 @@
       <description><![CDATA[Se pronostican lluvias muy fuertes en regiones de Quintana Roo y fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Vespertino del 16 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_16.pdf]]></description>
       <pubDate>Fri, 18 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_16</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Vespertino 15 DEC 2026: Esta noche se prevén lluvias torrenciales en regiones de Chiapas y Tabasco</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_15.pdf</link>
-      <description><![CDATA[Esta noche se prevén lluvias torrenciales en regiones de Chiapas y Tabasco — Reporte Vespertino del 15 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_15.pdf]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_15</guid>
       <category>Comunicado</category>
     </item>
     <item>
@@ -63,6 +55,22 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
+      <title>⚠️ Alerta SMN: Viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h: istmo y golfo de Tehuantepec (Oax y Chis).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h: istmo y golfo de Tehuantepec (Oax y Chis).]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:23:33 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-18-9888</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
+      <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
       <title>📋 SMN Reporte Matutino 17 DEC 2026: Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf</link>
       <description><![CDATA[Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf]]></description>
@@ -77,14 +85,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <pubDate>Fri, 18 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_16</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Fri, 18 Dec 2026 06:27:02 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-18-47cd</guid>
-      <category>Alerta</category>
     </item>
   </channel>
 </rss>
