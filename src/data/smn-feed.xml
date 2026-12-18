@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:23:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:27:12 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -33,11 +33,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 18 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 703 | 18 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ Y PUNTUALES FUERTES EN ZONAS DE SINALOA, NAYARIT, JALISCO, AGUASCALIENTES, DURANGO, ZACATECAS, SAN LUIS POTOSÍ, NUEVO LEÓN, TAMAULIPAS, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 703
+Ciudad de México a 18 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ Y PUNTUALES FUERTES EN ZONAS DE SINALOA, NAYARIT, JALISCO, AGUASCALIENTES, DURANGO, ZACATECAS, SAN LUIS POTOSÍ, NUEVO LEÓN, TAMAULIPAS, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO.
+
+Para hoy, la entrada de humedad generada por un río atmosférico que cruza desde el occidente hasta el noreste del país, en interacción con una circulación ciclónica y una vaguada en niveles medios y altos sobre el noroeste de México, ocasionarán chubascos con lluvias puntuales fuertes en zonas del occidente centro, norte y noreste del territorio nacional con probabilidad de caída de nieve o aguanieve durante la mañana en zonas serranas de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. Por otra parte, el frente frío núm.…]]></description>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-18-703</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 18 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 18 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-18-12</guid>
@@ -63,28 +82,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Fri, 18 Dec 2026 05:23:10 -0600</pubDate>
+      <pubDate>Fri, 18 Dec 2026 06:27:02 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-18-47cd</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 702 | 17 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE PUEBLA, VERACRUZ, OAXACA, CHIAPAS, TABASCO, YUCATÁN Y QUINTANA ROO
-
----
-Pronóstico Meteorológico General
-No. Aviso: 702
-Ciudad de México a 17 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE PUEBLA, VERACRUZ, OAXACA, CHIAPAS, TABASCO, YUCATÁN Y QUINTANA ROO
-
-En el transcurso de esta noche y madrugada del viernes, el frente frío núm. 13 recorrerá rápidamente el noreste y oriente del país y un canal de baja presión extendido sobre el occidente del golfo de México ocasionarán lluvias muy fuertes en Puebla (sureste), Veracruz (costa y sur), Oaxaca (norte y este), Chiapas (norte), Tabasco (oeste y sur), Yucatán (este) y Quintana Roo (norte); lluvias fuertes en Tamaulipas (costa) y Campeche (este y suroeste); e intervalos de chubascos en Nuevo León, San Luis Potosí e Hidalgo, y lluvias aisladas en Querétaro.…]]></description>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-17-702</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
