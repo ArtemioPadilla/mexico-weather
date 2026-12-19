@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:25:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:22:52 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -65,6 +65,14 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
+      <title>⚠️ Alerta SMN: Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Sat, 19 Dec 2026 07:22:42 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-19-6493</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
       <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
       <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
@@ -79,14 +87,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <pubDate>Sat, 19 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_17</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Sat, 19 Dec 2026 06:24:57 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-19-6493</guid>
-      <category>Alerta</category>
     </item>
   </channel>
 </rss>
