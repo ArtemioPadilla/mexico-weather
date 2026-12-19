@@ -5,16 +5,24 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:21:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:37:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Se pronostica viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Se pronostica viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Fri, 18 Dec 2026 17:21:44 -0600</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:37:02 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-18-792b</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 18 DEC 2026: Se prevén lluvias de fuertes a muy fuertes en estados del norte, occidente y sureste de México, incluida la Península...</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_18.pdf</link>
+      <description><![CDATA[Se prevén lluvias de fuertes a muy fuertes en estados del norte, occidente y sureste de México, incluida la Península... — Reporte Vespertino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_18.pdf]]></description>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_18</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Vespertino 17 DEC 2026: Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro...</title>
@@ -33,30 +41,31 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 703 | 18 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 704 | 18 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ Y PUNTUALES FUERTES EN ZONAS DE SINALOA, NAYARIT, JALISCO, AGUASCALIENTES, DURANGO, ZACATECAS, SAN LUIS POTOSÍ, NUEVO LEÓN, TAMAULIPAS, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO
+      <description><![CDATA[SE PREVÉN LLUVIAS FUERTES A MUY FUERTES EN ESTADOS DEL NORTE, OCCIDENTE Y SURESTE DEL PAÍS, INCLUIDA LA PENÍNSULA DE YUCATÁN
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 703
+No. Aviso: 704
 Ciudad de México a 18 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ Y PUNTUALES FUERTES EN ZONAS DE SINALOA, NAYARIT, JALISCO, AGUASCALIENTES, DURANGO, ZACATECAS, SAN LUIS POTOSÍ, NUEVO LEÓN, TAMAULIPAS, OAXACA, CHIAPAS, TABASCO Y QUINTANA ROO.
 
-Para hoy, la entrada de humedad generada por un río atmosférico que cruza desde el occidente hasta el noreste del país, en interacción con una circulación ciclónica y una vaguada en niveles medios y altos sobre el noroeste de México, ocasionarán chubascos con lluvias puntuales fuertes en zonas del occidente centro, norte y noreste del territorio nacional con probabilidad de caída de nieve o aguanieve durante la mañana en zonas serranas de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. Por otra parte, el frente frío núm.…]]></description>
+SE PREVÉN LLUVIAS FUERTES A MUY FUERTES EN ESTADOS DEL NORTE, OCCIDENTE Y SURESTE DEL PAÍS, INCLUIDA LA PENÍNSULA DE YUCATÁN
+
+Durante esta noche y la madrugada del sábado, un río atmosférico, que cruza desde el occidente hasta el noreste de la República Mexicana, aunado a una vaguada y una circulación ciclónica en altura sobre el noroeste del país, ocasionarán lluvias puntuales muy fuertes en Sinaloa (sur), Durango (sur), Nayarit (norte), Jalisco (norte), Zacatecas (este y oeste), Aguascalientes y San Luis Potosí (norte y oeste); lluvias fuertes en Tamaulipas (suroeste); intervalos de chubascos en Baja California Sur, Coahuila, Nuevo León, Colima, Michoacán, Guanajuato, Querétaro, Hidalgo y Puebla; además de lluvias aisladas en Chihuahua y Guerrero. A su vez, durante la madrugada del sábado hay probabilidad de caída de nieve o aguanieve en zonas altas de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. Por otro lado, la interacción del frente núm.…]]></description>
       <pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-18-703</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-18-704</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 18 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 18 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 18 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 18 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-18-12</guid>
@@ -76,14 +85,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf]]></description>
       <pubDate>Fri, 18 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_17</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 16 DEC 2026: Se pronostican lluvias fuertes en zonas de Veracruz, Oaxaca, Tabasco y Quintana Roo</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_16.pdf</link>
-      <description><![CDATA[Se pronostican lluvias fuertes en zonas de Veracruz, Oaxaca, Tabasco y Quintana Roo — Reporte Matutino del 16 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_16.pdf]]></description>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_16</guid>
       <category>Comunicado</category>
     </item>
   </channel>
