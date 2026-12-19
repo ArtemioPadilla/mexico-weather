@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:23:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:21:53 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -25,20 +25,20 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Vespertino 16 DEC 2026: Se pronostican lluvias muy fuertes en regiones de Quintana Roo y fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_16.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en regiones de Quintana Roo y fuertes en zonas de Veracruz, Tabasco, Oaxaca y Chiapas — Reporte Vespertino del 16 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_16.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_16</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
       <title>⚠️ Alerta SMN: Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de componente norte de 50 a 70 km/h con rachas de 90 a 110 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Sat, 19 Dec 2026 12:23:42 -0600</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:21:43 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-19-6493</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Comunicado 19 DEC 2026: Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,...</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf</link>
+      <description><![CDATA[Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,... — Comunicado del 19 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf]]></description>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_19</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 705 | 19 de Diciembre del 2026 | Emisión 06:00h</title>
