@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:24:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:25:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -22,6 +22,22 @@
       <description><![CDATA[Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro... — Reporte Vespertino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_17.pdf]]></description>
       <pubDate>Sun, 20 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_17</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:25:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-20-839a</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Comunicado 20 DEC 2026: Se pronostican lluvias intensas en zonas de Durango, Sinaloa y Nayarit</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_20.pdf</link>
+      <description><![CDATA[Se pronostican lluvias intensas en zonas de Durango, Sinaloa y Nayarit — Comunicado del 20 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_20.pdf]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_20</guid>
       <category>Comunicado</category>
     </item>
     <item>
@@ -56,23 +72,15 @@ Hoy, el río atmosférico y una vaguada en niveles medios y altos de la atmósfe
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 09:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 12:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 20 de diciembre del 2026
-Emisión: 09:00
+Emisión: 12:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-20-12</guid>
       <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:24:47 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-20-839a</guid>
-      <category>Alerta</category>
     </item>
     <item>
       <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
@@ -80,14 +88,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
       <pubDate>Sun, 20 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 17 DEC 2026: Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf</link>
-      <description><![CDATA[Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_17</guid>
       <category>Comunicado</category>
     </item>
   </channel>
