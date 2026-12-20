@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:24:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:24:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -56,11 +56,11 @@ Hoy, el río atmosférico y una vaguada en niveles medios y altos de la atmósfe
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 06:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 09:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 20 de diciembre del 2026
-Emisión: 06:00
+Emisión: 09:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-20-12</guid>
@@ -70,7 +70,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Lluvias fuertes con puntuales muy fuertes (50 a 75 mm): Sin, Dgo, Zac, Nay y Jal. Probabilidad de caída de nieve/aguanieve, durante la mañana: zonas serranas de Dgo, Zac, Coah, SLP y NL. Temperaturas máximas de 35 a 40 °C: Col, Mich, Gro, Oax y Chis. Viento de componente norte de 30 a 40 km/h con rachas de 50 a 70 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Sun, 20 Dec 2026 08:24:02 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 09:23:56 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-20-839a</guid>
       <category>Alerta</category>
     </item>
