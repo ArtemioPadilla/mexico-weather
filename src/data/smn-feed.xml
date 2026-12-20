@@ -5,22 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:22:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:29:41 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
-    <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Durango. Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Coahuila.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Durango. Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Coahuila.]]></description>
-      <pubDate>Sat, 19 Dec 2026 23:22:47 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-19-3cc6</guid>
-      <category>Alerta</category>
-    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 18 DEC 2026: Se prevén lluvias de fuertes a muy fuertes en estados del norte, occidente y sureste de México, incluida la Península...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_18.pdf</link>
       <description><![CDATA[Se prevén lluvias de fuertes a muy fuertes en estados del norte, occidente y sureste de México, incluida la Península... — Reporte Vespertino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_18.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_18</guid>
       <category>Comunicado</category>
     </item>
@@ -28,7 +20,7 @@
       <title>📋 SMN Reporte Vespertino 17 DEC 2026: Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_17.pdf</link>
       <description><![CDATA[Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro... — Reporte Vespertino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_17.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_17</guid>
       <category>Comunicado</category>
     </item>
@@ -36,9 +28,44 @@
       <title>📋 SMN Comunicado 19 DEC 2026: Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf</link>
       <description><![CDATA[Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,... — Comunicado del 19 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_19</guid>
       <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 00:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
+      <description><![CDATA[Aviso de Potencial de Tormentas
+Ciudad de México, 20 de diciembre del 2026
+Emisión: 00:00
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-20-12</guid>
+      <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
+      <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 17 DEC 2026: Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf</link>
+      <description><![CDATA[Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf]]></description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_17</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Durango. Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Coahuila.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Durango. Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Coahuila.]]></description>
+      <pubDate>Sun, 20 Dec 2026 00:29:31 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-20-3cc6</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 706 | 19 de Diciembre del 2026 | Emisión 18:00h</title>
@@ -59,33 +86,6 @@ Durante esta noche y madrugada del domingo, un río atmosférico, una vaguada y 
       <pubDate>Sat, 19 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-pronostico-general-2026-12-19-706</guid>
       <category>Pronóstico General</category>
-    </item>
-    <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 19 de diciembre del 2026 | Emisión 21:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
-      <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 19 de diciembre del 2026
-Emisión: 21:00
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-19-12</guid>
-      <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 17 DEC 2026: Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf</link>
-      <description><![CDATA[Se prevén para este jueves lluvias muy fuertes en regiones de Veracruz, Oaxaca, Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_17.pdf]]></description>
-      <pubDate>Sat, 19 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_17</guid>
-      <category>Comunicado</category>
     </item>
   </channel>
 </rss>
