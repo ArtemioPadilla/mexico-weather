@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:27:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:27:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Lluvias muy fuertes con puntuales intensas (75 a 150 mm): zonas de Durango, Sinaloa y Nayarit.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Lluvias muy fuertes con puntuales intensas (75 a 150 mm): zonas de Durango, Sinaloa y Nayarit.]]></description>
-      <pubDate>Sun, 20 Dec 2026 19:26:57 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:27:07 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-20-d641</guid>
       <category>Alerta</category>
     </item>
