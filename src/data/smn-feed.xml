@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:22:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:27:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -41,11 +41,39 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 21 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 709 | 21 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[LLUVIAS PUNTUALES FUERTES EN ZONAS DE BAJA CALIFORNIA, DURANGO, SINALOA Y NAYARIT • OCURRIRÁ EL SOLSTICIO DE INVIERNO EN EL HEMISFERIO NORTE
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 709
+Ciudad de México a 21 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+
+LLUVIAS PUNTUALES FUERTES EN ZONAS DE BAJA CALIFORNIA, DURANGO, SINALOA Y NAYARIT
+
+Durante este día, el frente frío núm. 14 sobre el noroeste de México, en interacción con una vaguada en niveles medios y altos de la atmósfera y con las corrientes en chorro polar y subtropical, darán origen a la Segunda Tormenta Invernal de la temporada, originando un marcado descenso de temperatura y rachas de viento en dicha región, además de lluvias fuertes y la posible caída de nieve o aguanieve en sierras de Baja California. Por otra parte, se mantendrá ambiente frío a muy frío, con heladas durante la madrugada en zonas de la Mesa del Norte, la Mesa Central y el oriente de la República Mexicana. Finalmente, el río atmosférico comenzará a debilitarse paulatinamente.
+
+ 
+
+HOY 21 DE DICIEMBRE, A LAS 14:50 HORAS (TIEMPO DEL CENTRO) OCURRIRÁ EL SOLSTICIO DE INVIERNO EN EL HEMISFERIO NORTE
+
+ 
+
+…]]></description>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-21-709</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 21 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 21 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Mon, 21 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-21-12</guid>
@@ -60,33 +88,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Temperaturas de -10 a -5 °C con heladas: zonas serranas de Durango y Chihuahua</title>
+      <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California; y con posibles tolvaneras: Baja California, Sonora y Chihuahua.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas de -10 a -5 °C con heladas: zonas serranas de Durango y Chihuahua]]></description>
-      <pubDate>Mon, 21 Dec 2026 05:22:46 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-21-2186</guid>
+      <description><![CDATA[Probabilidad de caída de nieve/aguanieve: sierras de Baja California.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:27:40 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-21-1c6f</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 708 | 20 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS MUY FUERTES A INTENSAS EN ZONAS DE DURANGO, SINALOA Y NAYARIT • OCURRIRÁ EL SOLSTICIO DE INVIERNO EN EL HEMISFERIO NORTE
-
----
-Pronóstico Meteorológico General
-No. Aviso: 708
-Ciudad de México a 20 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-LLUVIAS MUY FUERTES A INTENSAS EN ZONAS DE DURANGO, SINALOA Y NAYARIT
-
-En el transcurso de esta noche y madrugada del lunes, el ingreso de aire marítimo tropical hacia territorio mexicano, favorecido por el río atmosférico, aunado a una vaguada en niveles medios de la atmósfera sobre el noreste de México, originarán la probabilidad de lluvias muy fuertes a intensas en Durango (sur), Sinaloa (sur) y Nayarit (norte); lluvias fuertes en Coahuila (sureste), Nuevo León (oeste y sur), Tamaulipas (suroeste), San Luis Potosí (norte y oeste), Aguascalientes, Zacatecas (norte y oeste) y Jalisco (norte), así como chubascos en Colima Michoacán y Guanajuato. Por su parte, un canal de baja presión sobre el occidente del golfo de México, favorecerá la probabilidad de chubascos dispersos en zonas de Veracruz, Oaxaca y Chiapas. Finalmente, un nuevo frente frío (núm. 14) se aproximará a la frontera noroeste del país.
-
-Durante el lunes, el frente frío núm.…]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-20-708</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
