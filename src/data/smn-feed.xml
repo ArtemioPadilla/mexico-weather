@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:46:49 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Lluvias muy fuertes con puntuales intensas (75 a 150 mm): zonas de Durango, Sinaloa y Nayarit.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Lluvias muy fuertes con puntuales intensas (75 a 150 mm): zonas de Durango, Sinaloa y Nayarit.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:23:11 -0600</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:46:42 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-20-d641</guid>
       <category>Alerta</category>
     </item>
@@ -49,34 +49,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 707 | 20 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 708 | 20 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE DURANGO, SINALOA, NAYARIT, JALISCO Y ZACATECAS CON POSIBLE CAIDA DE NIEVE O AGUANIEVE EN SIERRAS DE DURANGO, ZACATECAS, COAHUILA, SAN LUIS POTOSÍ Y NUEVO LEÓN
+      <description><![CDATA[LLUVIAS MUY FUERTES A INTENSAS EN ZONAS DE DURANGO, SINALOA Y NAYARIT • OCURRIRÁ EL SOLSTICIO DE INVIERNO EN EL HEMISFERIO NORTE
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 707
+No. Aviso: 708
 Ciudad de México a 20 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
- 
+LLUVIAS MUY FUERTES A INTENSAS EN ZONAS DE DURANGO, SINALOA Y NAYARIT
 
-SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE DURANGO, SINALOA, NAYARIT, JALISCO Y ZACATECAS CON POSIBLE CAIDA DE NIEVE O AGUANIEVE EN SIERRAS DE DURANGO, ZACATECAS, COAHUILA, SAN LUIS POTOSÍ Y NUEVO LEÓN
+En el transcurso de esta noche y madrugada del lunes, el ingreso de aire marítimo tropical hacia territorio mexicano, favorecido por el río atmosférico, aunado a una vaguada en niveles medios de la atmósfera sobre el noreste de México, originarán la probabilidad de lluvias muy fuertes a intensas en Durango (sur), Sinaloa (sur) y Nayarit (norte); lluvias fuertes en Coahuila (sureste), Nuevo León (oeste y sur), Tamaulipas (suroeste), San Luis Potosí (norte y oeste), Aguascalientes, Zacatecas (norte y oeste) y Jalisco (norte), así como chubascos en Colima Michoacán y Guanajuato. Por su parte, un canal de baja presión sobre el occidente del golfo de México, favorecerá la probabilidad de chubascos dispersos en zonas de Veracruz, Oaxaca y Chiapas. Finalmente, un nuevo frente frío (núm. 14) se aproximará a la frontera noroeste del país.
 
- 
-
-Hoy, el río atmosférico y una vaguada en niveles medios y altos de la atmósfera favorecerán lluvias puntuales muy fuertes en zonas de Durango, Sinaloa, Nayarit, Jalisco y Zacatecas; lluvias puntuales fuertes en zonas de Coahuila, Nuevo León, Tamaulipas, San Luis Potosí y Aguascalientes, así como lluvias con chubascos en el occidente y centro del país, con posible caída de nieve o aguanieve durante la mañana en zonas montañosas de Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. Un canal de baja presión en el oriente y sureste de México propiciará lluvias e intervalos de chubascos en dichas regiones, incluida la península de Yucatán. Además de viento de componente norte con rachas de 50 a 70 km/h en el istmo y el golfo de Tehuantepec.…]]></description>
+Durante el lunes, el frente frío núm.…]]></description>
       <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-20-707</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-20-708</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 20 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 20 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 20 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-20-12</guid>
