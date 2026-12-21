@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:27:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:23:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -14,14 +14,6 @@
       <description><![CDATA[Se prevén lluvias de fuertes a muy fuertes en estados del norte, occidente y sureste de México, incluida la Península... — Reporte Vespertino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_18.pdf]]></description>
       <pubDate>Mon, 21 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_18</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Vespertino 17 DEC 2026: Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_17.pdf</link>
-      <description><![CDATA[Esta noche se prevén lluvias muy fuertes en zonas de Puebla, Veracruz, Oaxaca, Chiapas, Tabasco, Yucatán y Quintana Ro... — Reporte Vespertino del 17 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_17.pdf]]></description>
-      <pubDate>Mon, 21 Dec 2026 17:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_17</guid>
       <category>Comunicado</category>
     </item>
     <item>
@@ -80,20 +72,28 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
+      <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California; y con posibles tolvaneras: Baja California, Sonora y Chihuahua.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Probabilidad de caída de nieve/aguanieve: sierras de Baja California.]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:23:30 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-21-1c6f</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 21 DEC 2026: Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf</link>
+      <description><![CDATA[Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_21</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
       <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
       <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
       <pubDate>Mon, 21 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California; y con posibles tolvaneras: Baja California, Sonora y Chihuahua.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Probabilidad de caída de nieve/aguanieve: sierras de Baja California.]]></description>
-      <pubDate>Mon, 21 Dec 2026 06:27:40 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-21-1c6f</guid>
-      <category>Alerta</category>
     </item>
   </channel>
 </rss>
