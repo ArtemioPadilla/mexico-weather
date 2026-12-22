@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:26:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:27:36 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -41,11 +41,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 711 | 22 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PRONOSTICAN RACHAS DE VIENTO FUERTES A MUY FUERTES EN ESTADOS DEL NOROESTE Y NORTE DE MÉXICO, ASÍ COMO POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SIERRAS DE BAJA CALIFORNIA, SONORA, CHIHUAHUA Y DURANGO
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 711
+Ciudad de México a 22 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+ 
+
+SE PRONOSTICAN RACHAS DE VIENTO FUERTES A MUY FUERTES EN ESTADOS DEL NOROESTE Y NORTE DE MÉXICO, ASÍ COMO POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SIERRAS DE BAJA CALIFORNIA, SONORA, CHIHUAHUA Y DURANGO
+
+Para hoy el frente frío núm. 14 se desplazará sobre el norte del país, la segunda tormenta invernal se localizará en el noroeste del territorio nacional, lo que favorecerá un marcado descenso de temperatura y rachas de viento fuertes a muy fuertes en ambas regiones, con probabilidad de chubascos en Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, lluvias aisladas en la península de Baja California, así como posible caída de nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango. Por otra parte, el ingreso de humedad del océano Pacífico, golfo de México y mar Caribe, propiciará lluvias aisladas en el noreste, oriente y sureste del país, incluida la península de Yucatán.…]]></description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-22-711</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 22 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-22-12</guid>
@@ -63,32 +84,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Durango.]]></description>
-      <pubDate>Tue, 22 Dec 2026 05:25:57 -0600</pubDate>
+      <pubDate>Tue, 22 Dec 2026 06:27:25 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-22-7d88</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 710 | 21 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE BAJA CALIFORNIA, DURANGO, SINALOA Y NAYARIT
-
----
-Pronóstico Meteorológico General
-No. Aviso: 710
-Ciudad de México a 21 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- 
-
-EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE BAJA CALIFORNIA, DURANGO, SINALOA Y NAYARIT
-
- 
-
-En el transcurso de esta noche y madrugada del martes, el frente frío núm. 14 recorrerá el noroeste del país, en interacción con una vaguada en niveles medios y altos de la atmósfera y con las corrientes en chorro polar y subtropical, darán origen a la Segunda Tormenta Invernal de la temporada, originando un marcado descenso de las temperaturas en el noroeste y norte de México, así como lluvias fuertes en Baja California (noroeste), Durango (oeste y sur) y Sinaloa (este y sur), chubascos en Sonora, Chihuahua y Zacatecas; y lluvias aisladas en Baja California Sur y Aguascalientes, además de la posible caída de nieve o aguanieve en sierras de Baja California, extendiéndose durante la madrugada del martes en las sierras de Sonora, Chihuahua y Durango.  y fuertes rachas de viento de 50 a 60 km/h con rachas de 70 a 90 km/h en el golfo de California; y con pos…]]></description>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-21-710</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
