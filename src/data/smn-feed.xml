@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:23:54 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California; y con posibles tolvaneras: Baja California, Sonora y Chihuahua.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Temperaturas máximas de 35 a 40 °C: Colima, Michoacán, Guerrero, Oaxaca y Chiapas. Probabilidad de caída de nieve/aguanieve: sierras de Baja California.]]></description>
-      <pubDate>Mon, 21 Dec 2026 18:38:38 -0600</pubDate>
+      <pubDate>Mon, 21 Dec 2026 19:23:41 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-21-7fb5</guid>
       <category>Alerta</category>
     </item>
@@ -75,19 +75,11 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 21 DEC 2026: Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México</title>
+      <title>📋 SMN Reporte Matutino 21 DEC 2026: Debido a la segunda tormenta invernal de la temporada, se esperan lluvias fuertes en zonas de Baja California, Durango y...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf</link>
-      <description><![CDATA[Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
+      <description><![CDATA[Debido a la segunda tormenta invernal de la temporada, se esperan lluvias fuertes en zonas de Baja California, Durango y... — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
       <pubDate>Mon, 21 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_21</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 18 DEC 2026: Se pronostican lluvias muy fuertes en el sur de Veracruz</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en el sur de Veracruz — Reporte Matutino del 18 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_18.pdf]]></description>
-      <pubDate>Mon, 21 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_18</guid>
       <category>Comunicado</category>
     </item>
   </channel>
