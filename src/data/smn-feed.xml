@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:25:27 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h y tolvaneras: Chihuahua, Coahuila, Durango y Zacatecas.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Sonora, Nuevo León, San Luis Potosí y Aguascalientes.]]></description>
-      <pubDate>Tue, 22 Dec 2026 20:26:50 -0600</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:25:19 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-22-fd7f</guid>
       <category>Alerta</category>
     </item>
@@ -54,11 +54,11 @@ Durante esta noche y madrugada del miércoles, la Segunda Tormenta Invernal de l
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 18:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 21:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 22 de diciembre del 2026
-Emisión: 18:00
+Emisión: 21:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-22-12</guid>
