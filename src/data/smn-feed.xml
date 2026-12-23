@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:28:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -33,11 +33,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 23 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 713 | 23 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[LLUVIAS Y CHUBASCOS EN ZONAS DEL OCCIDENTE, CENTRO, ORIENTE Y SUR DEL PAÍS
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 713
+Ciudad de México a 23 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+ 
+
+LLUVIAS Y CHUBASCOS EN ZONAS DEL OCCIDENTE, CENTRO, ORIENTE Y SUR DEL PAÍS
+
+Durante este día, el frente frío núm. 14 se desplazará sobre el noreste de México y el litoral del golfo de México, ocasionando lluvias y chubascos en los estados de Hidalgo, Puebla, Veracruz y Oaxaca. Así mismo, la masa de aire polar asociada al frente, en interacción con las corrientes en chorro subtropical y polar y con una vaguada en niveles medios y altos de la atmósfera, mantendrá el marcado descenso de las temperaturas matutinas en zonas serranas de los estados del norte de México, así como rachas de viento sobre las entidades de la Mesa del Norte. Al mismo tiempo, dicha masa de aire polar ocasionará evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h y oleaje de 1.5 a 2.5 metros de altura en la costa de Tamaulipas; y de 30 a 40 km/h con rachas de 50 a 70 km/h con oleaje de 1.0 a 2.0 metros de altura en la costa de Veracruz.…]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-23-713</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 23 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 23 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-23-12</guid>
@@ -60,33 +81,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Sonora, Chihuahua y Durango.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h: Tamaulipas; de 30 a 40 km/h con rachas de 50 a 70 km/h: Veracruz.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Durango.]]></description>
-      <pubDate>Wed, 23 Dec 2026 05:22:56 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-23-7d88</guid>
+      <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: golfo de California, Baja California, Baja California Sur, Sonora (costa) y Sinaloa (costa).]]></description>
+      <pubDate>Wed, 23 Dec 2026 06:28:03 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-23-3d90</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 712 | 22 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[Y LA SEGUNDA TORMENTA INVERNAL MANTENDRÁ EL MARCADO DESCENSO DE LA TEMPERATURA EN EL NORTE DEL PAÍS
-
----
-Pronóstico Meteorológico General
-No. Aviso: 712
-Ciudad de México a 22 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- 
-
-EL FRENTE FRÍO NÚM. 14 Y LA SEGUNDA TORMENTA INVERNAL MANTENDRÁ EL MARCADO DESCENSO DE LA TEMPERATURA EN EL NORTE DEL PAÍS
-
-Durante esta noche y madrugada del miércoles, la Segunda Tormenta Invernal de la temporada sobre el suroeste de los Estados Unidos, en interacción con una vaguada en niveles medios y altos de la atmósfera y con el frente frío núm. 14 sobre el norte y noreste del país, propiciarán intervalos de chubascos en Sonora, Chihuahua, Durango y Sinaloa; además de la posible caída de nieve o aguanieve en las sierras de Sonora y Chihuahua.…]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-22-712</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
