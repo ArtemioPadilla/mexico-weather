@@ -5,22 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:23:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:32:30 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
-    <item>
-      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Sonora, Chihuahua y Durango.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Durango.]]></description>
-      <pubDate>Tue, 22 Dec 2026 23:23:17 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-22-7d88</guid>
-      <category>Alerta</category>
-    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 22 DEC 2026: Debido al frente frío núm. 14 y la segunda tormenta invernal, continuará el descenso de la temperatura en el norte de...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_22.pdf</link>
       <description><![CDATA[Debido al frente frío núm. 14 y la segunda tormenta invernal, continuará el descenso de la temperatura en el norte de... — Reporte Vespertino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_22.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_22</guid>
       <category>Comunicado</category>
     </item>
@@ -28,7 +20,7 @@
       <title>📋 SMN Reporte Vespertino 21 DEC 2026: Debido a la segunda tormenta invernal de la temporada, se esperan lluvias fuertes en zonas de Baja California, Durango y...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_21.pdf</link>
       <description><![CDATA[Debido a la segunda tormenta invernal de la temporada, se esperan lluvias fuertes en zonas de Baja California, Durango y... — Reporte Vespertino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_21.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:00:00 -0600</pubDate>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_21</guid>
       <category>Comunicado</category>
     </item>
@@ -36,9 +28,44 @@
       <title>📋 SMN Comunicado 20 DEC 2026: Se pronostican lluvias intensas en zonas de Durango, Sinaloa y Nayarit</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_20.pdf</link>
       <description><![CDATA[Se pronostican lluvias intensas en zonas de Durango, Sinaloa y Nayarit — Comunicado del 20 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_20.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_20</guid>
       <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 23 de diciembre del 2026 | Emisión 00:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
+      <description><![CDATA[Aviso de Potencial de Tormentas
+Ciudad de México, 23 de diciembre del 2026
+Emisión: 00:00
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-23-12</guid>
+      <category>Aviso Tormentas</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 22 DEC 2026: Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf</link>
+      <description><![CDATA[Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_22</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Matutino 21 DEC 2026: Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf</link>
+      <description><![CDATA[Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_21</guid>
+      <category>Comunicado</category>
+    </item>
+    <item>
+      <title>⚠️ Alerta SMN: Temperaturas mínimas de -15 a -10 °C con heladas: zonas serranas de Sonora, Chihuahua y Durango.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Baja California, Sonora, Chihuahua y Durango.]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:32:20 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-23-7d88</guid>
+      <category>Alerta</category>
     </item>
     <item>
       <title>🌩️ Pronóstico Meteorológico General — SMN | No. 712 | 22 de Diciembre del 2026 | Emisión 18:00h</title>
@@ -60,33 +87,6 @@ Durante esta noche y madrugada del miércoles, la Segunda Tormenta Invernal de l
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-pronostico-general-2026-12-22-712</guid>
       <category>Pronóstico General</category>
-    </item>
-    <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 21:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
-      <description><![CDATA[Aviso de Potencial de Tormentas
-Ciudad de México, 22 de diciembre del 2026
-Emisión: 21:00
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-potencial-tormentas-2026-12-22-12</guid>
-      <category>Aviso Tormentas</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 22 DEC 2026: Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf</link>
-      <description><![CDATA[Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_22</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 21 DEC 2026: Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf</link>
-      <description><![CDATA[Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_21</guid>
-      <category>Comunicado</category>
     </item>
   </channel>
 </rss>
