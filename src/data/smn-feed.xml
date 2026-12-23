@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:23:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:24:37 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -60,7 +60,7 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h: Tamaulipas; de 30 a 40 km/h con rachas de 50 a 70 km/h: Veracruz.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: golfo de California, Baja California, Baja California Sur, Sonora (costa) y Sinaloa (costa).]]></description>
-      <pubDate>Wed, 23 Dec 2026 09:23:38 -0600</pubDate>
+      <pubDate>Wed, 23 Dec 2026 10:24:29 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-23-3d90</guid>
       <category>Alerta</category>
     </item>
