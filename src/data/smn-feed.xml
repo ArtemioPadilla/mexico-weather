@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:22:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:40:04 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de 50 a 60 km/h con rachas de 70 a 90 km/h y tolvaneras: Chihuahua, Coahuila, Durango y Zacatecas.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Sonora, Nuevo León, San Luis Potosí y Aguascalientes.]]></description>
-      <pubDate>Tue, 22 Dec 2026 17:22:13 -0600</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:39:56 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-22-fd7f</guid>
       <category>Alerta</category>
     </item>
@@ -33,49 +33,41 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>📋 SMN Comunicado 19 DEC 2026: Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf</link>
-      <description><![CDATA[Se prevén lluvias de muy fuertes a intensas en zonas de Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Veracruz,... — Comunicado del 19 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMeteorologico2026_12_19.pdf]]></description>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMeteorologico2026_12_19</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 711 | 22 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 712 | 22 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN RACHAS DE VIENTO FUERTES A MUY FUERTES EN ESTADOS DEL NOROESTE Y NORTE DE MÉXICO, ASÍ COMO POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SIERRAS DE BAJA CALIFORNIA, SONORA, CHIHUAHUA Y DURANGO
+      <description><![CDATA[Y LA SEGUNDA TORMENTA INVERNAL MANTENDRÁ EL MARCADO DESCENSO DE LA TEMPERATURA EN EL NORTE DEL PAÍS
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 711
+No. Aviso: 712
 Ciudad de México a 22 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
  
 
-SE PRONOSTICAN RACHAS DE VIENTO FUERTES A MUY FUERTES EN ESTADOS DEL NOROESTE Y NORTE DE MÉXICO, ASÍ COMO POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SIERRAS DE BAJA CALIFORNIA, SONORA, CHIHUAHUA Y DURANGO
+EL FRENTE FRÍO NÚM. 14 Y LA SEGUNDA TORMENTA INVERNAL MANTENDRÁ EL MARCADO DESCENSO DE LA TEMPERATURA EN EL NORTE DEL PAÍS
 
-Para hoy el frente frío núm. 14 se desplazará sobre el norte del país, la segunda tormenta invernal se localizará en el noroeste del territorio nacional, lo que favorecerá un marcado descenso de temperatura y rachas de viento fuertes a muy fuertes en ambas regiones, con probabilidad de chubascos en Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, lluvias aisladas en la península de Baja California, así como posible caída de nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango. Por otra parte, el ingreso de humedad del océano Pacífico, golfo de México y mar Caribe, propiciará lluvias aisladas en el noreste, oriente y sureste del país, incluida la península de Yucatán.…]]></description>
+Durante esta noche y madrugada del miércoles, la Segunda Tormenta Invernal de la temporada sobre el suroeste de los Estados Unidos, en interacción con una vaguada en niveles medios y altos de la atmósfera y con el frente frío núm. 14 sobre el norte y noreste del país, propiciarán intervalos de chubascos en Sonora, Chihuahua, Durango y Sinaloa; además de la posible caída de nieve o aguanieve en las sierras de Sonora y Chihuahua.…]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-22-711</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-22-712</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 22 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 22 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Tue, 22 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-22-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 22 DEC 2026: Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas</title>
+      <title>📋 SMN Reporte Matutino 22 DEC 2026: Debido al frente frío núm. 14 y la segunda tormenta invernal, continuará el descenso de la temperatura en el norte de...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf</link>
-      <description><![CDATA[Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
+      <description><![CDATA[Debido al frente frío núm. 14 y la segunda tormenta invernal, continuará el descenso de la temperatura en el norte de... — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
       <pubDate>Tue, 22 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_22</guid>
       <category>Comunicado</category>
