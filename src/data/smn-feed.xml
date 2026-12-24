@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:24:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:28:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -33,11 +33,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 24 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 715 | 24 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PREVÉN LLUVIAS INTENSAS A PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS, TABASCO, VERACRUZ Y OAXACA, ASÍ COMO EVENTO DE • MUY FUERTE A INTENSO EN EL GOLFO DE MEXICO E ISTMO Y GOLFO DE TEHUANTEPEC
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 715
+Ciudad de México a 24 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PREVÉN LLUVIAS INTENSAS A PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS, TABASCO, VERACRUZ Y OAXACA, ASÍ COMO EVENTO DE “NORTE” MUY FUERTE A INTENSO EN EL GOLFO DE MEXICO E ISTMO Y GOLFO DE TEHUANTEPEC
+
+Para hoy, el frente frío núm. 14 recorrerá el sureste de México y la península de Yucatán y ocasionará lluvias puntuales torrenciales en Chiapas (norte) y Tabasco (sur); lluvias puntuales intensas en Veracruz (sur) y Oaxaca (este); lluvias puntuales muy fuertes en Puebla (este); y lluvias puntuales fuertes en Campeche (suroeste), Yucatán (este) y Quintana Roo.…]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-24-715</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 24 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 24 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-24-12</guid>
@@ -63,30 +82,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas mínimas menores a -15 °C con heladas: zonas serranas de Chihuahua y Durango; y de -15 a -10 °C con heladas: zonas serranas de Baja California, Sonora y Coahuila.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Nuevo León y Zacatecas.]]></description>
-      <pubDate>Thu, 24 Dec 2026 05:23:51 -0600</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:28:25 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-24-d4f6</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 714 | 23 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[Y SU MASA DE AIRE POLAR OCASIONARÁN EVENTO DE NORTE FUERTE A INTENSO, MARCADO DESCENSO DE TEMPERATURA E INCREMENTO DEL POTENCIAL DE LLUVIAS EN EL PAÍS
-
----
-Pronóstico Meteorológico General
-No. Aviso: 714
-Ciudad de México a 23 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-
-EL FRENTE FRÍO NÚM. 14 Y SU MASA DE AIRE POLAR OCASIONARÁN EVENTO DE NORTE FUERTE A INTENSO, MARCADO DESCENSO DE TEMPERATURA E INCREMENTO DEL POTENCIAL DE LLUVIAS EN EL PAÍS
-
-
-Durante la noche y madrugada del jueves, el frente frío núm. 14 mantendrá un rápido desplazamiento sobre el golfo de México, ocasionando intervalos de chubascos en Hidalgo, Puebla, Veracruz y Oaxaca.  De igual forma, la masa de aire polar que impulsa al sistema frontal origina marcado descenso de las temperaturas en el norte y oriente del país, así como evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h en Tamaulipas y norte de Veracruz; así como vientos con rachas de 50 a 70 km/h en Coahuila, Nuevo León, San Luis Potosí y Querétaro.…]]></description>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-23-714</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
