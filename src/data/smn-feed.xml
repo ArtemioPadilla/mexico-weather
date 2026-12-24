@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:23:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:39:17 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h: Tamaulipas; de 30 a 40 km/h con rachas de 50 a 70 km/h: Veracruz.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: golfo de California, Baja California, Baja California Sur, Sonora (costa) y Sinaloa (costa).]]></description>
-      <pubDate>Wed, 23 Dec 2026 17:23:03 -0600</pubDate>
+      <pubDate>Wed, 23 Dec 2026 18:39:10 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-23-3d90</guid>
       <category>Alerta</category>
     </item>
@@ -33,41 +33,41 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 713 | 23 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 714 | 23 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS Y CHUBASCOS EN ZONAS DEL OCCIDENTE, CENTRO, ORIENTE Y SUR DEL PAÍS
+      <description><![CDATA[Y SU MASA DE AIRE POLAR OCASIONARÁN EVENTO DE NORTE FUERTE A INTENSO, MARCADO DESCENSO DE TEMPERATURA E INCREMENTO DEL POTENCIAL DE LLUVIAS EN EL PAÍS
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 713
+No. Aviso: 714
 Ciudad de México a 23 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
- 
 
-LLUVIAS Y CHUBASCOS EN ZONAS DEL OCCIDENTE, CENTRO, ORIENTE Y SUR DEL PAÍS
+EL FRENTE FRÍO NÚM. 14 Y SU MASA DE AIRE POLAR OCASIONARÁN EVENTO DE NORTE FUERTE A INTENSO, MARCADO DESCENSO DE TEMPERATURA E INCREMENTO DEL POTENCIAL DE LLUVIAS EN EL PAÍS
 
-Durante este día, el frente frío núm. 14 se desplazará sobre el noreste de México y el litoral del golfo de México, ocasionando lluvias y chubascos en los estados de Hidalgo, Puebla, Veracruz y Oaxaca. Así mismo, la masa de aire polar asociada al frente, en interacción con las corrientes en chorro subtropical y polar y con una vaguada en niveles medios y altos de la atmósfera, mantendrá el marcado descenso de las temperaturas matutinas en zonas serranas de los estados del norte de México, así como rachas de viento sobre las entidades de la Mesa del Norte. Al mismo tiempo, dicha masa de aire polar ocasionará evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h y oleaje de 1.5 a 2.5 metros de altura en la costa de Tamaulipas; y de 30 a 40 km/h con rachas de 50 a 70 km/h con oleaje de 1.0 a 2.0 metros de altura en la costa de Veracruz.…]]></description>
+
+Durante la noche y madrugada del jueves, el frente frío núm. 14 mantendrá un rápido desplazamiento sobre el golfo de México, ocasionando intervalos de chubascos en Hidalgo, Puebla, Veracruz y Oaxaca.  De igual forma, la masa de aire polar que impulsa al sistema frontal origina marcado descenso de las temperaturas en el norte y oriente del país, así como evento de “Norte” de 50 a 60 km/h con rachas de 70 a 90 km/h en Tamaulipas y norte de Veracruz; así como vientos con rachas de 50 a 70 km/h en Coahuila, Nuevo León, San Luis Potosí y Querétaro.…]]></description>
       <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-23-713</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-23-714</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 23 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 23 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 23 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Wed, 23 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-23-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 23 DEC 2026: Para este miércoles se pronostica evento de Norte con rachas de 70 a 90 km/h Tamaulipas y de 50 a 70 km/h en Veracruz</title>
+      <title>📋 SMN Reporte Matutino 23 DEC 2026: Se prevé evento de norte de fuerte a intenso, un marcado descenso de la temperatura y el incremento del potencial de ll...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_23.pdf</link>
-      <description><![CDATA[Para este miércoles se pronostica evento de Norte con rachas de 70 a 90 km/h Tamaulipas y de 50 a 70 km/h en Veracruz — Reporte Matutino del 23 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_23.pdf]]></description>
+      <description><![CDATA[Se prevé evento de norte de fuerte a intenso, un marcado descenso de la temperatura y el incremento del potencial de ll... — Reporte Matutino del 23 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_23.pdf]]></description>
       <pubDate>Wed, 23 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_23</guid>
       <category>Comunicado</category>
@@ -78,14 +78,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
       <pubDate>Wed, 23 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_22</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 21 DEC 2026: Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf</link>
-      <description><![CDATA[Para este lunes se prevé el desarrollo de la segunda tormenta invernal sobre el noroeste de México — Reporte Matutino del 21 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_21.pdf]]></description>
-      <pubDate>Wed, 23 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_21</guid>
       <category>Comunicado</category>
     </item>
   </channel>
