@@ -5,16 +5,24 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:26:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:26:14 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
-      <title>⚠️ Alerta SMN: Lluvias torrenciales (150 a 250 mm): zonas de Chiapas (norte) y Tabasco (sur).</title>
+      <title>⚠️ Alerta SMN: Lluvias puntuales torrenciales (150 a 250 mm): en zonas de Chiapas y Tabasco. Temperaturas mínimas menores a -15 °C con heladas: zonas serranas de Chihuahua.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” (rachas 100 a 120 km/h): Istmo y golfo Tehuantepec.]]></description>
-      <pubDate>Thu, 24 Dec 2026 21:25:59 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-24-3f8d</guid>
+      <description><![CDATA[Temperaturas mínimas de -15 a -10 °C con heladas; sierras de de Durango. Temperaturas mínimas de -10 a -5 °C con heladas: sierras de Baja California, Sonora, C...]]></description>
+      <pubDate>Thu, 24 Dec 2026 22:26:05 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-24-287a</guid>
       <category>Alerta</category>
+    </item>
+    <item>
+      <title>📋 SMN Reporte Vespertino 24 DEC 2026: Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca</title>
+      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_24.pdf</link>
+      <description><![CDATA[Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca — Reporte Vespertino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_24.pdf]]></description>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-comunicado-ReporteVespertino2026_12_24</guid>
+      <category>Comunicado</category>
     </item>
     <item>
       <title>📋 SMN Reporte Vespertino 23 DEC 2026: Se prevé evento de norte de fuerte a intenso, un marcado descenso de la temperatura y el incremento del potencial de ll...</title>
@@ -63,9 +71,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 24 DEC 2026: Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca</title>
+      <title>📋 SMN Reporte Matutino 24 DEC 2026: Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf</link>
-      <description><![CDATA[Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca — Reporte Matutino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf]]></description>
+      <description><![CDATA[Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ... — Reporte Matutino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf]]></description>
       <pubDate>Thu, 24 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_24</guid>
       <category>Comunicado</category>
