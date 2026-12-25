@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:22:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:40:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Lluvias torrenciales (150 a 250 mm): zonas de Chiapas (norte) y Tabasco (sur).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas 100 a 120 km/h): Istmo y golfo Tehuantepec.]]></description>
-      <pubDate>Thu, 24 Dec 2026 17:22:45 -0600</pubDate>
+      <pubDate>Thu, 24 Dec 2026 18:40:08 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-24-3f8d</guid>
       <category>Alerta</category>
     </item>
@@ -33,30 +33,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 715 | 24 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 716 | 24 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PREVÉN LLUVIAS INTENSAS A PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS, TABASCO, VERACRUZ Y OAXACA, ASÍ COMO EVENTO DE • MUY FUERTE A INTENSO EN EL GOLFO DE MEXICO E ISTMO Y GOLFO DE TEHUANTEPEC
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS Y TABASCO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 715
+No. Aviso: 716
 Ciudad de México a 24 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PREVÉN LLUVIAS INTENSAS A PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS, TABASCO, VERACRUZ Y OAXACA, ASÍ COMO EVENTO DE “NORTE” MUY FUERTE A INTENSO EN EL GOLFO DE MEXICO E ISTMO Y GOLFO DE TEHUANTEPEC
+EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES TORRENCIALES EN ZONAS DE CHIAPAS Y TABASCO
 
-Para hoy, el frente frío núm. 14 recorrerá el sureste de México y la península de Yucatán y ocasionará lluvias puntuales torrenciales en Chiapas (norte) y Tabasco (sur); lluvias puntuales intensas en Veracruz (sur) y Oaxaca (este); lluvias puntuales muy fuertes en Puebla (este); y lluvias puntuales fuertes en Campeche (suroeste), Yucatán (este) y Quintana Roo.…]]></description>
+En el transcurso de esta noche y madrugada del viernes, el frente frío núm. 14 recorrerá el sureste del país y la península de Yucatán, ocasionará lluvias puntuales torrenciales en zonas de Chiapas y Tabasco; lluvias intensas en zonas de Veracruz y Oaxaca; lluvias muy fuertes en Puebla, Yucatán y Quintana Roo; así como lluvias fuertes en Campeche.…]]></description>
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-24-715</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-24-716</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 24 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 24 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 24 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Thu, 24 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-24-12</guid>
