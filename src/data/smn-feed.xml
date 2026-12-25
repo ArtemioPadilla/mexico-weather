@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:22:57 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Lluvias torrenciales (150 a 250 mm): zonas de Chiapas (norte) y Tabasco (sur).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” (rachas 100 a 120 km/h): Istmo y golfo Tehuantepec.]]></description>
-      <pubDate>Thu, 24 Dec 2026 18:40:08 -0600</pubDate>
+      <pubDate>Thu, 24 Dec 2026 19:22:47 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-24-3f8d</guid>
       <category>Alerta</category>
     </item>
@@ -63,9 +63,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 24 DEC 2026: Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ...</title>
+      <title>📋 SMN Reporte Matutino 24 DEC 2026: Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf</link>
-      <description><![CDATA[Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ... — Reporte Matutino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf]]></description>
+      <description><![CDATA[Se prevén lluvias torrenciales en regiones de Chiapas y Tabasco, e intensas en zonas de Veracruz y Oaxaca — Reporte Matutino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf]]></description>
       <pubDate>Thu, 24 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_24</guid>
       <category>Comunicado</category>
@@ -76,14 +76,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Para este miércoles se pronostica evento de Norte con rachas de 70 a 90 km/h Tamaulipas y de 50 a 70 km/h en Veracruz — Reporte Matutino del 23 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_23.pdf]]></description>
       <pubDate>Thu, 24 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_23</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 22 DEC 2026: Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf</link>
-      <description><![CDATA[Se pronostican chubascos en zonas de Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas — Reporte Matutino del 22 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_22.pdf]]></description>
-      <pubDate>Thu, 24 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_22</guid>
       <category>Comunicado</category>
     </item>
   </channel>
