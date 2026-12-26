@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:22:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:25:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -33,11 +33,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 26 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 719 | 26 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE CHIAPAS, CAMPECHE, YUCATÁN Y QUINTANA ROO
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 719
+Ciudad de México a 26 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE CHIAPAS, CAMPECHE, YUCATÁN Y QUINTANA ROO
+
+Para hoy, la masa de aire polar asociada al frente núm. 14 se desplazará hacia el oriente, permitiendo el ascenso de las temperaturas diurnas en el norte, centro, oriente y sureste del territorio nacional; no obstante, durante la mañana y noche, prevalecerá el ambiente frío a muy frío sobre la Mesa del Norte y la Mesa Central, así como ambiente gélido en las sierras de Chihuahua y Durango, Coahuila, Nuevo León, Zacatecas y San Luis Potosí, además de viento de componente norte con rachas de 80 a 100 km/h en el istmo y golfo de Tehuantepec. Un nuevo frente frío (núm. 15) ingresará durante la tarde en el norte del país y en interacción con la corriente en chorro subtropical, originará vientos con rachas de 40 a 60 km/h en estados fronterizos del norte de México.…]]></description>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-26-719</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 26 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 26 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sat, 26 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-26-12</guid>
@@ -63,30 +82,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Temperaturas mínimas de -15 a -10 °C con heladas durante la madrugada del sábado: zonas serranas de Sonora, Chihuahua y Durango.]]></description>
-      <pubDate>Sat, 26 Dec 2026 05:22:14 -0600</pubDate>
+      <pubDate>Sat, 26 Dec 2026 06:25:32 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-26-8032</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 718 | 25 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
-
----
-Pronóstico Meteorológico General
-No. Aviso: 718
-Ciudad de México a 25 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
- 
-
-EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
-
-En el transcurso de esta noche y madrugada del sábado, el frente frío núm. 14 se extenderá sobre el mar Caribe y dejará de afectar al país; a su vez, la masa de aire polar que impulsa al mencionado frente frío, en interacción con un canal de baja presión extendido sobre el sureste mexicano, ocasionarán lluvias puntuales muy fuertes en zonas de Chiapas (norte y este) y Quintana Roo (sur); lluvias puntuales fuertes en Oaxaca (norte y este), Veracruz (centro y sur) y Tabasco (sur); chubascos en Campeche y lluvias aisladas en Yucatán.…]]></description>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-25-718</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
