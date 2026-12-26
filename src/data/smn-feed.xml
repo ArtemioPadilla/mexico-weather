@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:22:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:39:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Fri, 25 Dec 2026 17:22:24 -0600</pubDate>
+      <pubDate>Fri, 25 Dec 2026 18:39:09 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-25-750c</guid>
       <category>Alerta</category>
     </item>
@@ -41,33 +41,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 717 | 25 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 718 | 25 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 717
+No. Aviso: 718
 Ciudad de México a 25 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
+ 
 
-LLUVIAS MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
+EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE CHIAPAS Y QUINTANA ROO
 
-Durante este día, el frente frío núm. 14 se extenderá al oriente de Quintana Roo, en interacción con un canal de baja presión en el sureste mexicano y la entrada de humedad del mar Caribe, originarán lluvias muy fuertes en zonas de Chiapas y Quintana Roo; lluvias fuertes en Oaxaca, Veracruz y Tabasco; chubascos en Campeche, y lluvias aisladas en Yucatán. Asimismo, la masa de aire polar asociada al frente, mantendrá el ambiente de frío a gélido, con heladas durante la madrugada, sobre entidades de la Mesa del Norte y la Mesa Central; y continuará el evento de “Norte” de fuerte a intenso en el sur del litoral del golfo de México, el istmo y golfo de Tehuantepec y la península de Yucatán. Por otra parte, la entrada de humedad proveniente del océano Pacífico propiciará lluvias e intervalos de chubascos en el occidente, centro y sur del país, además de lluvias puntuales fuertes en Puebla.
-
-…]]></description>
+En el transcurso de esta noche y madrugada del sábado, el frente frío núm. 14 se extenderá sobre el mar Caribe y dejará de afectar al país; a su vez, la masa de aire polar que impulsa al mencionado frente frío, en interacción con un canal de baja presión extendido sobre el sureste mexicano, ocasionarán lluvias puntuales muy fuertes en zonas de Chiapas (norte y este) y Quintana Roo (sur); lluvias puntuales fuertes en Oaxaca (norte y este), Veracruz (centro y sur) y Tabasco (sur); chubascos en Campeche y lluvias aisladas en Yucatán.…]]></description>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-25-717</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-25-718</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 25 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 25 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 25 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 25 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-25-12</guid>
