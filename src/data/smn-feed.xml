@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:27:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:23:10 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -61,6 +61,14 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Aviso Tormentas</category>
     </item>
     <item>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.]]></description>
+      <pubDate>Sun, 27 Dec 2026 07:23:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-27-750c</guid>
+      <category>Alerta</category>
+    </item>
+    <item>
       <title>📋 SMN Reporte Matutino 26 DEC 2026: Se pronostican vientos de fuertes a intensos en el istmo y golfo de Tehuantepec, así como en el litoral del golfo de M�...</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_26.pdf</link>
       <description><![CDATA[Se pronostican vientos de fuertes a intensos en el istmo y golfo de Tehuantepec, así como en el litoral del golfo de M�... — Reporte Matutino del 26 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_26.pdf]]></description>
@@ -83,14 +91,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <pubDate>Sun, 27 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_23</guid>
       <category>Comunicado</category>
-    </item>
-    <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Sun, 27 Dec 2026 06:27:14 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-27-750c</guid>
-      <category>Alerta</category>
     </item>
   </channel>
 </rss>
