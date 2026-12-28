@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:22:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:43:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Sun, 27 Dec 2026 17:22:25 -0600</pubDate>
+      <pubDate>Sun, 27 Dec 2026 18:42:51 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-27-750c</guid>
       <category>Alerta</category>
     </item>
@@ -33,36 +33,31 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 721 | 27 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 720 | 27 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
+      <description><![CDATA[EN LAS SIGUIENTES HORAS, SE PREVÉN LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 721
+No. Aviso: 720
 Ciudad de México a 27 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
 
-LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
+EN LAS SIGUIENTES HORAS, SE PREVÉN LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
 
-Durante este día, el frente frío núm. 15 se desplazará sobre la vertiente del golfo de México y originará lluvias intensas en el sureste mexicano y fuertes a muy fuertes en la península de Yucatán. La masa de aire frío asociada al frente ocasionará descenso de las temperaturas en el norte, noreste, centro y oriente de la República Mexicana, así como evento de “Norte” de intenso a severo en el litoral del golfo de México, la península de Yucatán y el istmo y golfo de Tehuantepec. Por otro lado, el ingreso de humedad proveniente del océano Pacífico ocasionará lluvias aisladas en Guerrero. Finalmente, en el resto del territorio mexicano se pronostica cielo despejado a parcialmente nublado y sin probabilidad de lluvia.
-
-El Servicio Meteorológico Nacional vigila los efectos del frente frío núm. 15 sobre el territorio nacional.
-
-Para más información consultar en:
-…]]></description>
+En el transcurso de esta tarde y noche, el frente frío núm. 15 se desplazará sobre el sureste del país y la península de Yucatán, mantendrá las condiciones para lluvias puntuales intensas en Veracruz (sur), Oaxaca (este), Chiapas (norte) y Tabasco (oeste y sur), así como lluvias puntuales muy fuertes en Campeche (suroeste y este), Yucatán (sur y este) y Quintana Roo (centro y sur).…]]></description>
       <pubDate>Sun, 27 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-27-721</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-27-720</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 27 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 27 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 27 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Sun, 27 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-27-12</guid>
