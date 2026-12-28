@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:29:18 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -25,11 +25,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 28 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 723 | 28 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA, CHIAPAS Y QUINTANA ROO
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 723
+Ciudad de México a 28 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA, CHIAPAS Y QUINTANA ROO
+
+Para hoy, el frente frío núm. 15 se desplazará sobre el sureste de México y la península de Yucatán, originando lluvias fuertes a muy fuertes en zonas de las citadas regiones. La masa de aire frío que lo impulsa será reforzada por una nueva masa de aire polar que ingresará sobre el norte del país, manteniendo el ambiente frío a muy frío con heladas al amanecer en estados del noroeste, norte, noreste y centro de México, así como ambiente gélido en sierras de Sonora, Chihuahua y Durango, además de evento de “Norte” fuerte a intenso en el golfo de México e istmo y golfo de Tehuantepec. Por otra parte, el ingreso de aire húmedo del océano Pacífico originará lluvias aisladas en Michoacán y Guerrero. Finalmente, en el resto del país persistirá cielo despejado y sin probabilidad de lluvia.
+
+El Servicio Meteorológico Nacional vigila los efectos del frente frío núm.…]]></description>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-28-723</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 28 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 28 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-28-12</guid>
@@ -60,32 +81,12 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.</title>
+      <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h: Oaxaca y Chiapas (istmo y golfo de Tehuantepec).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Evento de “Norte” de 80 a 90 km/h con rachas de 100 a 120 km/h: istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Mon, 28 Dec 2026 05:22:55 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-28-750c</guid>
+      <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h: Oaxaca y Chiapas (istmo y golfo de Tehuantepec).]]></description>
+      <pubDate>Mon, 28 Dec 2026 06:29:08 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-28-1daa</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 722 | 27 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[EN LAS SIGUIENTES HORAS, SE PREVÉN LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
-
----
-Pronóstico Meteorológico General
-No. Aviso: 722
-Ciudad de México a 27 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-
-EN LAS SIGUIENTES HORAS, SE PREVÉN LLUVIAS INTENSAS EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
-
-En el transcurso de esta tarde y noche, el frente frío núm. 15 se desplazará sobre el sureste del país y la península de Yucatán, mantendrá las condiciones para lluvias puntuales intensas en Veracruz (sur), Oaxaca (este), Chiapas (norte) y Tabasco (oeste y sur), así como lluvias puntuales muy fuertes en Campeche (suroeste y este), Yucatán (sur y este) y Quintana Roo (centro y sur).…]]></description>
-      <pubDate>Sun, 27 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-27-722</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
