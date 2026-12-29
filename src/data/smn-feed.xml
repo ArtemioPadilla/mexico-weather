@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:23:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:48:25 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en el istmo y golfo de Tehuantepec.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Evento de “Norte” de 60 a 70 km/h con rachas de 80 a 100 km/h en el istmo y golfo de Tehuantepec.]]></description>
-      <pubDate>Mon, 28 Dec 2026 17:23:06 -0600</pubDate>
+      <pubDate>Mon, 28 Dec 2026 18:48:18 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-28-5f3e</guid>
       <category>Alerta</category>
     </item>
@@ -25,41 +25,39 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 723 | 28 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 724 | 28 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA, CHIAPAS Y QUINTANA ROO
+      <description><![CDATA[EN PRÓXIMAS HORAS SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE TABASCO, CHIAPAS Y QUINTANA ROO
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 723
+No. Aviso: 724
 Ciudad de México a 28 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA, CHIAPAS Y QUINTANA ROO
+EN PRÓXIMAS HORAS SE PREVÉN LLUVIAS PUNTUALES MUY FUERTES EN ZONAS DE TABASCO, CHIAPAS Y QUINTANA ROO
 
-Para hoy, el frente frío núm. 15 se desplazará sobre el sureste de México y la península de Yucatán, originando lluvias fuertes a muy fuertes en zonas de las citadas regiones. La masa de aire frío que lo impulsa será reforzada por una nueva masa de aire polar que ingresará sobre el norte del país, manteniendo el ambiente frío a muy frío con heladas al amanecer en estados del noroeste, norte, noreste y centro de México, así como ambiente gélido en sierras de Sonora, Chihuahua y Durango, además de evento de “Norte” fuerte a intenso en el golfo de México e istmo y golfo de Tehuantepec. Por otra parte, el ingreso de aire húmedo del océano Pacífico originará lluvias aisladas en Michoacán y Guerrero. Finalmente, en el resto del país persistirá cielo despejado y sin probabilidad de lluvia.
-
-El Servicio Meteorológico Nacional vigila los efectos del frente frío núm.…]]></description>
+Durante esta noche y madrugada del martes, la masa de aire frío que impulsó al frente frío núm. 15 y reforzada por una masa de aire polar, mantendrá bancos de niebla y lluvias muy fuertes en Tabasco (oeste), Chiapas (norte) y Quintana Roo (sur), lluvias fuertes en Veracruz (sur), Oaxaca (este) y Campeche (suroeste) y chubascos en Puebla y Yucatán. De igual forma, prevalecerá el evento de “Norte” de fuerte a intenso en el litoral del golfo de México, istmo y golfo de Tehuantepec, así como ambiente de frío a muy frío en estados de la Mesa del Norte y Mesa Central. Por otra parte, canales de presión y el ingreso de humedad del océano Pacífico originarán chubascos en Baja California y lluvias aisladas en Michoacán y Guerrero. En el resto de la República Mexicana, se prevé cielo despejado a parcialmente nublado y sin probabilidad de lluvia. El frente frío núm.…]]></description>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-28-723</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-28-724</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 28 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 28 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 28 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Mon, 28 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-28-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 28 DEC 2026: Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca, Chiapas y Quintana Roo</title>
+      <title>📋 SMN Reporte Matutino 28 DEC 2026: Durante esta tarde se prevén lluvias muy fuertes en zonas de Chiapas, Tabasco y Quintana Roo</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_28.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca, Chiapas y Quintana Roo — Reporte Matutino del 28 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_28.pdf]]></description>
+      <description><![CDATA[Durante esta tarde se prevén lluvias muy fuertes en zonas de Chiapas, Tabasco y Quintana Roo — Reporte Matutino del 28 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_28.pdf]]></description>
       <pubDate>Mon, 28 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_28</guid>
       <category>Comunicado</category>
@@ -78,14 +76,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican vientos de fuertes a intensos en el istmo y golfo de Tehuantepec, así como en el litoral del golfo de M�... — Reporte Matutino del 26 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_26.pdf]]></description>
       <pubDate>Mon, 28 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_26</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 24 DEC 2026: Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ...</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf</link>
-      <description><![CDATA[Hoy, el frente frío número 14 originará lluvias torrenciales en regiones de Tabasco y Chiapas e intensas en Veracruz ... — Reporte Matutino del 24 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_24.pdf]]></description>
-      <pubDate>Mon, 28 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_24</guid>
       <category>Comunicado</category>
     </item>
   </channel>
