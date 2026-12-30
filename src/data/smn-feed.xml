@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:23:01 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -25,11 +25,11 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
+      <title>⚠️ Alerta SMN: Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Wed, 30 Dec 2026 12:25:51 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2026-12-30-6484</guid>
+      <description><![CDATA[Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
+      <pubDate>Wed, 30 Dec 2026 13:22:52 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2026-12-30-241e</guid>
       <category>Alerta</category>
     </item>
     <item>
