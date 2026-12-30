@@ -5,7 +5,7 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:23:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:28:22 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
@@ -25,11 +25,32 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 30 de diciembre del 2026 | Emisión 03:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 727 | 30 de Diciembre del 2026 | Emisión 06:00h</title>
+      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA
+
+---
+Pronóstico Meteorológico General
+No. Aviso: 727
+Ciudad de México a 30 de Diciembre del 2026.
+Emisión: 06:00h
+Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
+
+SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA
+
+Para hoy, una vaguada en niveles medios y altos de la atmósfera sobre el sureste del país y la península de Yucatán originará lluvias puntuales fuertes en zonas de Veracruz y Oaxaca; chubascos en Chiapas, Tabasco y Quintana Roo; y lluvias aisladas en Puebla, Campeche y Yucatán. A su vez, el ingreso de aire húmedo proveniente del océano Pacífico, asociado a las corrientes en chorro polar y subtropical, generará chubascos en Baja California. En el resto del territorio nacional, prevalecerá cielo despejado a parcialmente nublado y sin probabilidad de lluvia. Se prevé que la masa de aire polar comience a modificar sus características térmicas, favoreciendo el incremento de las temperaturas vespertinas; no obstante, se mantendrá el ambiente frío a muy frío durante la madrugada y noche, con heladas matutinas, en entidades de la Mesa del Norte y de la Mesa Central, así como en estados del oriente de México.
+
+…]]></description>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 -0600</pubDate>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-30-727</guid>
+      <category>Pronóstico General</category>
+    </item>
+    <item>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 30 de diciembre del 2026 | Emisión 06:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 30 de diciembre del 2026
-Emisión: 03:00
+Emisión: 06:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Wed, 30 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-30-12</guid>
@@ -63,31 +84,9 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <title>⚠️ Alerta SMN: Temperaturas mínimas de -10 a -5 °C con heladas: zonas serranas de Chihuahua y Durango.</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de componente norte de 60 a 70 km/h con rachas de 80 a 100 km/h: istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Wed, 30 Dec 2026 05:23:48 -0600</pubDate>
+      <pubDate>Wed, 30 Dec 2026 06:28:13 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-30-5295</guid>
       <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 726 | 29 de Diciembre del 2026 | Emisión 18:00h</title>
-      <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
-
----
-Pronóstico Meteorológico General
-No. Aviso: 726
-Ciudad de México a 29 de Diciembre del 2026.
-Emisión: 18:00h
-Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
-
-
-EN LAS PRÓXIMAS HORAS, SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ, TABASCO, OAXACA Y CHIAPAS
-
- 
-
-Para esta noche y madrugada, una nueva masa de aire polar cubrirá gran parte del territorio nacional, manteniendo el ambiente muy frío a frío con heladas y bancos de niebla en estados de la Mesa del Norte, la Mesa Central, noroeste, noreste y oriente del país, así como ambiente gélido en sierras de Chihuahua y Durango. Asimismo, propiciará viento de componente norte en el istmo y golfo de Tehuantepec, además de lluvias fuertes en Veracruz (sur), Oaxaca (este), Tabasco (oeste) y Chiapas (norte), chubascos en Campeche y Quintana Roo, y lluvias aisladas en Yucatán. El ingreso de humedad asociado a las corrientes en chorro polar y subtropical, originarán chubascos en Baja California y Puebla; así como lluvias aisladas en Baja California Sur, Sinaloa, Michoacán, Guerrero e Hidalgo.…]]></description>
-      <pubDate>Tue, 29 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-29-726</guid>
-      <category>Pronóstico General</category>
     </item>
   </channel>
 </rss>
