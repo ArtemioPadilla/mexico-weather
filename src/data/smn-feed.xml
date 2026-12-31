@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:22:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:38:13 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Wed, 30 Dec 2026 17:22:47 -0600</pubDate>
+      <pubDate>Wed, 30 Dec 2026 18:38:04 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-30-241e</guid>
       <category>Alerta</category>
     </item>
@@ -33,41 +33,39 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 727 | 30 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 728 | 30 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA
+      <description><![CDATA[EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA • SE MANTIENE EN VIGILANCIA LA FORMACIÓN DE LA TERCERA TORMENTA INVERNAL DURANTE EL FIN DE SEMANA SOBRE EL NOROESTE DE LA REPÚBLICA MEXICANA
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 727
+No. Aviso: 728
 Ciudad de México a 30 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA
+EN LAS PRÓXIMAS HORAS SE PRONOSTICAN LLUVIAS PUNTUALES FUERTES EN ZONAS DE VERACRUZ Y OAXACA
 
-Para hoy, una vaguada en niveles medios y altos de la atmósfera sobre el sureste del país y la península de Yucatán originará lluvias puntuales fuertes en zonas de Veracruz y Oaxaca; chubascos en Chiapas, Tabasco y Quintana Roo; y lluvias aisladas en Puebla, Campeche y Yucatán. A su vez, el ingreso de aire húmedo proveniente del océano Pacífico, asociado a las corrientes en chorro polar y subtropical, generará chubascos en Baja California. En el resto del territorio nacional, prevalecerá cielo despejado a parcialmente nublado y sin probabilidad de lluvia. Se prevé que la masa de aire polar comience a modificar sus características térmicas, favoreciendo el incremento de las temperaturas vespertinas; no obstante, se mantendrá el ambiente frío a muy frío durante la madrugada y noche, con heladas matutinas, en entidades de la Mesa del Norte y de la Mesa Central, así como en estados del oriente de México.
-
-…]]></description>
+En el transcurso de esta noche y madrugada del jueves, la vaguada en niveles medios y altos de la atmósfera sobre el sureste del país y la península de Yucatán originará lluvias puntuales fuertes en zonas de Veracruz y Oaxaca, chubascos en Chiapas, Tabasco y Quintana Roo; y lluvias aisladas en Puebla, Campeche y Yucatán; además de viento de componente norte de 40 a 50 km/h con rachas de 60 a 80 km/h y oleaje de 1.5 a 2.5 metros de altura en el istmo y golfo de Tehuantepec.…]]></description>
       <pubDate>Wed, 30 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-30-727</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-30-728</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 30 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 30 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 30 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Wed, 30 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-30-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 30 DEC 2026: Se pronostican lluvias fuertes en zonas de Veracruz y Oaxaca</title>
+      <title>📋 SMN Reporte Matutino 30 DEC 2026: Se prevén lluvias fuertes en zonas de Veracruz y Oaxaca</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_30.pdf</link>
-      <description><![CDATA[Se pronostican lluvias fuertes en zonas de Veracruz y Oaxaca — Reporte Matutino del 30 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_30.pdf]]></description>
+      <description><![CDATA[Se prevén lluvias fuertes en zonas de Veracruz y Oaxaca — Reporte Matutino del 30 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_30.pdf]]></description>
       <pubDate>Wed, 30 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_30</guid>
       <category>Comunicado</category>
@@ -78,14 +76,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican lluvias fuertes en regiones de Veracruz, Oaxaca, Tabasco y Chiapas — Reporte Matutino del 29 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_29.pdf]]></description>
       <pubDate>Wed, 30 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_29</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 28 DEC 2026: Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca, Chiapas y Quintana Roo</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_28.pdf</link>
-      <description><![CDATA[Se pronostican lluvias muy fuertes en zonas de Veracruz, Tabasco, Oaxaca, Chiapas y Quintana Roo — Reporte Matutino del 28 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_28.pdf]]></description>
-      <pubDate>Wed, 30 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_28</guid>
       <category>Comunicado</category>
     </item>
   </channel>
