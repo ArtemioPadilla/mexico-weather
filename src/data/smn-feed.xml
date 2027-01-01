@@ -5,14 +5,14 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:22:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:43:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
     <item>
       <title>⚠️ Alerta SMN: Viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).</title>
       <link>https://smn.conagua.gob.mx/es/</link>
       <description><![CDATA[Viento de componente norte de 50 a 60 km/h con rachas de 70 a 90 km/h en el istmo y golfo de Tehuantepec (Oaxaca y Chiapas).]]></description>
-      <pubDate>Thu, 31 Dec 2026 17:22:45 -0600</pubDate>
+      <pubDate>Thu, 31 Dec 2026 18:43:25 -0600</pubDate>
       <guid isPermaLink="false">smn-alert-2026-12-31-21d7</guid>
       <category>Alerta</category>
     </item>
@@ -33,43 +33,45 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 729 | 31 de Diciembre del 2026 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 730 | 31 de Diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[LLUVIAS FUERTES EN ZONAS DE BAJA CALIFORNIA • SE MANTIENE EN VIGILANCIA LA FORMACIÓN DE LA TERCERA TORMENTA INVERNAL SOBRE EL NOROESTE DE LA REPÚBLICA MEXICANA, DURANTE EL FIN DE SEMANA
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS FUERTES EN ZONAS DE BAJA CALIFORNIA • SE MANTIENE EN VIGILANCIA LA FORMACIÓN DE LA TERCERA TORMENTA INVERNAL SOBRE EL NOROESTE DE LA REPÚBLICA MEXICANA, A PARTIR DE ESTE VIERNES Y DURANTE EL FIN DE SEMANA
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 729
+No. Aviso: 730
 Ciudad de México a 31 de Diciembre del 2026.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
+ 
 
-LLUVIAS FUERTES EN ZONAS DE BAJA CALIFORNIA
+SE PRONOSTICAN LLUVIAS FUERTES EN ZONAS DE BAJA CALIFORNIA
 
-Durante este día, una vaguada en niveles medios y altos de la atmósfera se extenderá sobre el sureste mexicano y la península de Yucatán originando lluvias y chubascos en las regiones mencionadas. Por otra parte, el ingreso de humedad del océano Pacífico generado por la corriente en chorro polar, propiciará lluvias puntuales fuertes en Baja California. Así mismo, el ingreso de humedad del océano Pacífico y golfo de México ocasionará lluvias aisladas en Tamaulipas, Puebla, Michoacán y Guerrero. Simultáneamente, una circulación anticiclónica en niveles medios de la atmósfera favorecerá cielo despejado a parcialmente nublado y sin probabilidad de lluvia en gran parte del territorio nacional, así como incremento de las temperaturas en la mayor parte de la República Mexicana, manteniendo ambiente frío a muy frío durante la madrugada y la noche, con heladas matutinas en zonas de la Mesa del Norte, la Mesa Central y el oriente del país.
+ 
 
+Durante esta noche y madrugada del viernes, una vaguada en niveles medios y altos de la atmósfera extendida sobre el sureste mexicano y la península de Yucatán, originarán lluvias y chubascos en dichas regiones. Por otra parte, el paso de la corriente en chorro polar propiciará condiciones inestables y lluvias puntuales fuertes en Baja California (noroeste). Así mismo, el ingreso de humedad del océano Pacífico y golfo de México ocasionará lluvias aisladas en Tamaulipas, Puebla, Michoacán y Guerrero. Además, se espera un ambiente frío a muy frío durante la noche y madrugada, con heladas matutinas en zonas altas de la Mesa del Norte, la Mesa Central y el oriente del país.
 
-…]]></description>
+Para mañana, se originará la tercera tormenta invernal de la temporada en el noroeste de México, a partir del ingreso del nuevo frente frío núm.…]]></description>
       <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2026-12-31-729</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2026-12-31-730</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 31 de diciembre del 2026 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 31 de diciembre del 2026 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 31 de diciembre del 2026
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Thu, 31 Dec 2026 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2026-12-31-12</guid>
       <category>Aviso Tormentas</category>
     </item>
     <item>
-      <title>📋 SMN Reporte Matutino 31 DEC 2026: Se pronostican lluvias fuertes en el noroeste de Baja California</title>
+      <title>📋 SMN Reporte Matutino 31 DEC 2026: Se prevén lluvias fuertes en zonas de Baja California</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_31.pdf</link>
-      <description><![CDATA[Se pronostican lluvias fuertes en el noroeste de Baja California — Reporte Matutino del 31 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_31.pdf]]></description>
+      <description><![CDATA[Se prevén lluvias fuertes en zonas de Baja California — Reporte Matutino del 31 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_31.pdf]]></description>
       <pubDate>Thu, 31 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_31</guid>
       <category>Comunicado</category>
@@ -80,14 +82,6 @@ Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite 
       <description><![CDATA[Se pronostican lluvias fuertes en zonas de Veracruz y Oaxaca — Reporte Matutino del 30 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_30.pdf]]></description>
       <pubDate>Thu, 31 Dec 2026 07:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_30</guid>
-      <category>Comunicado</category>
-    </item>
-    <item>
-      <title>📋 SMN Reporte Matutino 29 DEC 2026: Se pronostican lluvias fuertes en regiones de Veracruz, Oaxaca, Tabasco y Chiapas</title>
-      <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_29.pdf</link>
-      <description><![CDATA[Se pronostican lluvias fuertes en regiones de Veracruz, Oaxaca, Tabasco y Chiapas — Reporte Matutino del 29 DEC 2026. Descarga el PDF: https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteMatutino2026_12_29.pdf]]></description>
-      <pubDate>Thu, 31 Dec 2026 07:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-comunicado-ReporteMatutino2026_12_29</guid>
       <category>Comunicado</category>
     </item>
   </channel>
