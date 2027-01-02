@@ -5,9 +5,17 @@
     <link>https://smn.conagua.gob.mx/es/</link>
     <description>Alertas meteorológicas, comunicados de prensa y pronósticos del Servicio Meteorológico Nacional (SMN / Conagua), México.</description>
     <language>es-mx</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:23:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:44:40 +0000</lastBuildDate>
     <ttl>60</ttl>
     <generator>smn_rss.py / ArtemIO</generator>
+    <item>
+      <title>⚠️ Alerta SMN: Lluvias muy fuertes con puntuales intensas (75 a 150 mm): Baja California (norte y centro).</title>
+      <link>https://smn.conagua.gob.mx/es/</link>
+      <description><![CDATA[Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California, Baja California y Sonora. Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Baja Californi...]]></description>
+      <pubDate>Fri, 01 Jan 2027 20:44:31 -0600</pubDate>
+      <guid isPermaLink="false">smn-alert-2027-01-01-979f</guid>
+      <category>Alerta</category>
+    </item>
     <item>
       <title>📋 SMN Reporte Vespertino 31 DEC 2026: Se prevén lluvias fuertes en zonas de Baja California</title>
       <link>https://smn.conagua.gob.mx/files/pdfs/comunicados-de-prensa/ReporteVespertino2026_12_31.pdf</link>
@@ -33,38 +41,30 @@
       <category>Comunicado</category>
     </item>
     <item>
-      <title>⚠️ Alerta SMN: Lluvias muy fuertes con puntuales intensas (75 a 150 mm): Baja California (norte y centro).</title>
-      <link>https://smn.conagua.gob.mx/es/</link>
-      <description><![CDATA[Viento de 50 a 60 km/h con rachas de 70 a 90 km/h: golfo de California, Baja California y Sonora. Viento de 40 a 50 km/h con rachas de 60 a 80 km/h: Baja Californi...]]></description>
-      <pubDate>Fri, 01 Jan 2027 15:22:59 -0600</pubDate>
-      <guid isPermaLink="false">smn-alert-2027-01-01-979f</guid>
-      <category>Alerta</category>
-    </item>
-    <item>
-      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 001 | 01 de Enero del 2027 | Emisión 06:00h</title>
+      <title>🌩️ Pronóstico Meteorológico General — SMN | No. 002 | 01 de Enero del 2027 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-meteorologico-general</link>
-      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS EN ZONAS DE BAJA CALIFORNIA CON POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SUS ZONAS SERRANAS • SE MANTIENE EN VIGILANCIA LA FORMACIÓN DE LA TERCERA TORMENTA INVERNAL SOBRE EL NOROESTE DE LA REPÚBLICA MEXICANA, A PARTIR DE HOY VIERNES Y DURANTE EL FIN DE SEMANA
+      <description><![CDATA[SE PRONOSTICAN LLUVIAS INTENSAS EN BAJA CALIFORNIA, MUY FUERTES EN SONORA Y FUERTES BAJA CALIFORNIA SUR
 
 ---
 Pronóstico Meteorológico General
-No. Aviso: 001
+No. Aviso: 002
 Ciudad de México a 01 de Enero del 2027.
-Emisión: 06:00h
+Emisión: 18:00h
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:
 
-SE PRONOSTICAN LLUVIAS INTENSAS EN ZONAS DE BAJA CALIFORNIA CON POSIBLE CAÍDA DE NIEVE O AGUANIEVE EN SUS ZONAS SERRANAS
+SE PRONOSTICAN LLUVIAS INTENSAS EN BAJA CALIFORNIA, MUY FUERTES EN SONORA Y FUERTES BAJA CALIFORNIA SUR
 
-Para hoy, se originará la tercera tormenta invernal de la temporada en el noroeste de México, a partir del ingreso del nuevo frente frío núm. 16 y de su interacción con una vaguada en niveles medios y altos de la atmósfera y con las corrientes en chorro polar y subtropical; lo que propiciará lluvias intensas en zonas de Baja California; lluvias muy fuertes en zonas de Sonora; lluvias fuertes en el norte de Baja California Sur; y lluvias aisladas en Chihuahua y Sinaloa; además de rachas de viento muy fuertes a intensas, marcado descenso de temperatura en zonas de la península de Baja California y el noroeste del país, y con probabilidad para la caída de nieve o aguanieve en sierras de Baja California.…]]></description>
+Durante esta noche y madrugada del sábado, la interacción entre el frente frío núm. 16, una vaguada en niveles medios y altos de la atmósfera y las corrientes en chorro polar y subtropical, dan origen a la tercera tormenta invernal de la temporada en el extremo noroeste del país; estos sistemas favorecerán un marcado descenso de la temperatura, rachas de viento muy fuertes a intensas en dicha región, así como lluvias puntuales intensas en Baja California (norte y centro), muy fuertes en Sonora (noroeste y norte), fuertes en Baja California Sur (norte) y lluvias aisladas en Chihuahua y Sinaloa; además de la probabilidad para caída de nieve o aguanieve en zonas serranas de Baja California.…]]></description>
       <pubDate>Fri, 01 Jan 2027 12:00:00 -0600</pubDate>
-      <guid isPermaLink="false">smn-pronostico-general-2027-01-01-001</guid>
+      <guid isPermaLink="false">smn-pronostico-general-2027-01-01-002</guid>
       <category>Pronóstico General</category>
     </item>
     <item>
-      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 01 de enero del 2027 | Emisión 15:00h</title>
+      <title>⛈️ Aviso de Potencial de Tormentas — SMN | 01 de enero del 2027 | Emisión 18:00h</title>
       <link>https://smn.conagua.gob.mx/es/pronosticos/avisos/aviso-de-potencial-de-tormentas</link>
       <description><![CDATA[Aviso de Potencial de Tormentas
 Ciudad de México, 01 de enero del 2027
-Emisión: 15:00
+Emisión: 18:00
 Servicio Meteorológico Nacional, fuente oficial del Gobierno de México, emite el siguiente aviso:]]></description>
       <pubDate>Fri, 01 Jan 2027 12:00:00 -0600</pubDate>
       <guid isPermaLink="false">smn-potencial-tormentas-2027-01-01-12</guid>
